@@ -27,3 +27,121 @@ Item ID | Story | Estimation by  each member (in hrs) | Estimated (median) time
 </div><br /><!--EndFragment-->
 </body>
 </html>
+
+<html><body>
+<!--StartFragment--><br / id="docs-internal-guid-d0522590-7fff-da3d-e0bb-485b106e0e08"><br /><ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:disc;font-size:13.999999999999998pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:13.999999999999998pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">HOURS COMMITTED BY EACH MEMBER</span></p></li></ul><br /><div dir="ltr" style="margin-left:-17.25pt;" align="left">
+
+ID | Hours to be worked | 18th May | 19th May | 20th May | 21st May | 22ndMay | 23rd May | 24th May | 25th May | 26th May
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+M1 | Visnu | 3 | 6 | 1 | 3 | 1 | 4 | 1 | 5 | 5
+M2 | Basu | 2 | 4 | 4 | 3 | 2 | 3 | 1 | 6 | 3
+M3 | Hani | 4 | 6 | 4 | 3 | 3 | 1 | 5 | 4 | 1
+M4 | Pradheep | 3 | 5 | 3 | 2 | 1 | 5 | 3 | 4 | 4
+M5 | Sunitha | 6 | 4 | 2 | 1 | 5 | 2 | 4 | 5 | 2
+
+</div><!--EndFragment-->
+</body>
+</html>
+
+<html><body>
+<!--StartFragment--><br / id="docs-internal-guid-ee5fba17-7fff-7326-d0f1-d7f5eeeea7b2"><ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:disc;font-size:13.999999999999998pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:13.999999999999998pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">SPRINT BACKLOG WITH TASK BREAKDOWN</span></p></li></ul><br /><div dir="ltr" style="margin-left:0pt;" align="center">
+
+Item ID | Story | Task | Estimated time to complete (in hrs) | Deadline | Responsible member
+-- | -- | -- | -- | -- | --
+1 | As a travel Agent, I want to be able to create a new travel package, so that I am able to offer it to my customers. | Design database schema for travel packages. | 0:15 | 19th May | Sunitha
+Create a form for entering travel package details. | 0:15 | 19th May | Sunitha
+Implement backend logic to save the travel package data in the database. | 0:30 | 19th May | Hani
+Create a UI component to display the newly created travel package. | 0:30 | 20th May | Visnu
+2 | As a travel Agent, I want to be able to add flights to a travel package, so that I can provide a comprehensive itinerary to my customers. | Integrate with a flight booking API to retrieve flight information. | 0:15 | 20th May | Pradheep
+  | Design a UI component to select and add flights to the travel package. | 0:15 | 20th May | Hani
+  | Implement backend logic to associate flights with the travel package. | 0:15 | 20th May | Sunitha
+  | Update the itinerary UI component to display the added flights. | 0:15 | 20th May | Basu
+3 | As a travel Agent, I want to be able to add hotels to a travel package, so that I can provide a comprehensive itinerary to my customers. | Integrate with a flight booking API to retrieve flight information. | 0:15 | 20th May | Pradheep
+  | Design a UI component to select and add flights to the travel package. | 0:15 | 20th May | Hani
+  | Implement backend logic to associate flights with the travel package. | 0:15 | 20th May | Sunitha
+  | Update the itinerary UI component to display the added flights. | 0:15 | 20th May | Basu
+4 | As a travel Agent, I want to be able to add extra curricular activities to a travel package, so that I can provide a comprehensive itinerary to my customers. | Define a list of available extra-curricular activities. | 0:15 | 20th May | Basu
+  | Design a UI component to select and add activities to the travel package. | 0:30 | 20th May | Sunitha
+  | Implement backend logic to associate activities with the travel package. | 0:45 | 20th May | Pradheep
+  | Update the itinerary UI component to display the added activities. | 0:15 | 20th May | Visnu
+5 | As a travel Agent, I want to be able to modify travel packages so that I can make the necessary changes according to the customer's needs. | Design a form to edit travel package details. | 0:30 | 21st May | Basu
+  | Implement backend logic to update the travel package in the database. | 0:30 | 21st May | Visnu
+  | Update the UI component to reflect the modified travel package. | 0:30 | 21st May | Hani
+6 | As a travel Agent, I want to be able to search travel packages so that I can make the necessary changes to it. | Design a search interface for travel packages. | 1:00 | 20th May | Hani
+  | Implement backend logic to retrieve matching travel packages. | 0:30 | 20th May | Sunitha
+  | Display the search results in a UI component | 0:30 | 21st May | Pradheep
+7 | As a travel agent, I want to be able to delete travel packages that I might not offer to my customers. | Implement a delete functionality for travel packages. | 0:15 | 21st May | Basu
+  | Prompt for confirmation before deleting a travel package. | 0:15 | 21st May | Hani
+  | Update the UI component to remove the deleted travel package. | 0:15 | 21st May | Hani
+8 | As a customer, I want to be able to create a booking for a travel package, so that I can secure my reservation. | Design a booking form for customers to enter their information. | 0:15 | 22nd May | Visnu
+  | Implement backend logic to create a booking record in the database. | 0:45 | 22nd May | Sunitha
+  | Generate a confirmation number and display it to the customer. | 0:30 | 22nd May | Sunitha
+9 | As a customer, I want to be able to provide payment information and complete the booking process online, so that I can conveniently confirm my reservation. | Integrate with a payment gateway to process payments securely. | 1:00 | 25th May | Pradheep
+  | Design a UI component for customers to enter payment details. | 0:15 | 25th May | Pradheep
+  | Implement backend logic to handle payment processing and store payment information. | 0:45 | 25th May | Visnu
+10 | As a customer, I want to be able to modify a booking for a travel package, so that I can change my reservation. | Design a form to edit booking details. | 0:30 | 22nd May | Basu
+  | Implement backend logic to update the booking information in the database. | 1:15 | 22nd May | Sunitha
+  | Update the UI component to reflect the modified booking details. | 0:45 | 22nd May | Hani
+11 | As a customer, I want to be able to view my bookings, so that I can keep track of my travel arrangements. | Design a customer dashboard to display booking information. | 0:30 | 22nd May | Pradheep
+  | Implement backend logic to retrieve and display the customer's bookings. | 0:30 | 22nd May | Visnu
+12 | As a travel agent, I want to be able to view and manage all customer bookings, so that I can provide assistance and support when needed. | Design an interface for travel agents to access customer bookings. | 0:30 | 22nd May | Basu
+  | Implement backend logic to retrieve and display customer bookings for travel agents. | 0:30 | 23rd May | Hani
+  | Provide options for travel agents to manage bookings (edit, cancel, add notes). | 1:00 | 23rd May | Sunitha
+13 | As a travel agent, I want to be able to cancel customer bookings, so that I can provide assistance and support when needed. | Implement a cancellation functionality for customer bookings. | 0:15 | 23rd May | Visnu
+  | Send a notification to the customer about the cancellation. | 0:30 | 23rd May | Pradheep
+  | Update the UI component to reflect the canceled booking. | 0:15 | 23rd May | Hani
+14 | As a customer, I want to be able to create a new user account, so that I can access personalized services and manage my bookings. | Design a registration form for customers to create user accounts. | 1:30 | 23rd May | Basu
+  | Implement backend logic to store user account information in the database. | 1:00 | 24th May | Sunitha
+15 | As a customer, I want to be able to log into my user account using secure authentication, so that I can access my profile and booking information. | Design a login form for customers to enter their credentials. | 0:30 | 24th May | Basu
+  | Implement authentication mechanisms (username, password, social login) to verify user credentials. | 0:30 | 24th May | Visnu
+  | Create a user session to maintain authentication state. | 1:30 | 24th May | Hani
+16 | As a travel agent, I want to be able to create a new agent account, so that I can access additional features and assist customers in their bookings | Design a registration form for travel agents to create agent accounts. | 0:30 | 25th May | Pradheep
+  | Implement backend logic to store agent account information in the database. | 0:30 | 25th May | Sunitha
+17 | As a travel agent, I want to be able to log into my agent account and access exclusive features and customer booking information. | Design a login form for travel agents to enter their credentials. | 0:30 | 24th May | Basu
+  | Implement authentication mechanisms for travel agents. | 1:00 | 25th May | Pradheep
+  | Create an agent session to maintain authentication state. | 0:30 | 25th May | Hani
+  | Implement backend logic to retrieve and display exclusive features and customer booking information for travel agents. | 0:30 | 25th May | Sunitha
+18 | As an admin, I want to implement security measures, such as password encryption and session management, to protect user accounts from unauthorized access. | Research and choose a secure encryption algorithm. | 0:30 | 26th May | Basu
+  | Implement password encryption for user and agent account creation. | 1:30 | 26th May | Visnu
+  | Implement secure session management to prevent unauthorized access to user accounts. | 1:00 | 26th May | Hani
+  | Conduct regular security audits and updates to ensure ongoing protection. | continuous | ongoing | Pradheep
+
+</div><br /><br /><ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:disc;font-size:13.999999999999998pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:13.999999999999998pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">RISKS AND RISK MANAGEMENT</span></p></li></ul><!--EndFragment-->
+</body>
+</html>
+
+<html>
+<body>
+<table>
+  <thead>
+    <tr>
+      <th>Item ID</th>
+      <th>Story</th>
+      <th>Task</th>
+      <th>Estimated time to complete (in hrs)</th>
+      <th>Deadline</th>
+      <th>Responsible member</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>As a travel Agent, I want to be able to create a new travel package, so that I am able to offer it to my customers.</td>
+      <td>Design database schema for travel packages.</td>
+      <td>0:15</td>
+      <td>19th May</td>
+      <td>Sunitha</td>
+    </tr>
+    <!-- Rest of the rows -->
+    <!-- ... -->
+    <!-- ... -->
+  </tbody>
+</table>
+<br><br>
+<ul>
+  <li>
+    <span>RISKS AND RISK MANAGEMENT</span>
+  </li>
+</ul>
+</body>
+</html>
