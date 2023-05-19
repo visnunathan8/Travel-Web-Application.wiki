@@ -5,7 +5,7 @@
 
 Item ID | Story | Estimation by  each member (in hrs) | Estimated (median) time to complete (in hrs) | Priority
 -- | -- | -- | -- | --
-1 | As a travel Agent, I want to be able to create a new travel package, so that I am able to offer it to my customers. | M1: 1:30 M2: 1:45M3: 1:30M4: 1:30M5: 1:30 | 1:30 | High
+1 | As a travel Agent, I want to be able to create a new travel package, so that I am able to offer it to my customers. | M1: 1:30  M2: 1:45  M3: 1:30  M4: 1:30  M5: 1:30 | 1:30 | High
 2 | As a travel Agent, I want to be able to add flights to a travel package, so that I can provide a comprehensive itinerary to my customers. | M1: 1:15 M2: 1:00M3: 0:30M4: 1:00M5: 0:45 | 1:00 | High
 3 | As a travel Agent, I want to be able to add hotels to a travel package, so that I can provide a comprehensive itinerary to my customers. | M1: 1:15 M2: 1:00M3: 0:30M4: 1:00M5: 0:45 | 1:00 | High
 4 | As a travel Agent, I want to be able to add extra curricular activities to a travel package, so that I can provide a comprehensive itinerary to my customers. | M1: 1:45 M2: 1:30M3: 1:00M4: 1:15M5: 1:30 | 1:30 | High
