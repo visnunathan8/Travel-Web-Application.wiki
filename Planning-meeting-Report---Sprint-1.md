@@ -132,16 +132,49 @@ Create a UI component to display the newly created travel package. | 0:30 | 20th
       <td>19th May</td>
       <td>Sunitha</td>
     </tr>
-    <!-- Rest of the rows -->
-    <!-- ... -->
-    <!-- ... -->
-  </tbody>
+    </thead>
+  <tbody>
+    <tr>
+      <td></td>
+      <td></td>
+      <td>Create a form for entering travel package details.</td>
+      <td>0:15</td>
+      <td>19th May</td>
+      <td>Sunitha</td>
+    </tr>
+</thead>
+  <tbody>
+    <tr>
+      <td></td>
+      <td></td>
+      <td>Implement backend logic to save the travel package data in the database.</td>
+      <td>0:30</td>
+      <td>19th May</td>
+      <td>Hani</td>
+    </tr>
+</thead>
+  <tbody>
+    <tr>
+      <td></td>
+      <td></td>
+      <td>Create a UI component to display the newly created travel package.</td>
+      <td>0:30</td>
+      <td>20th May</td>
+      <td>Visnu</td>
+    </tr>
+</thead>
+  <tbody>
+    <tr>
+      <td>2</td>
+      <td>As a travel Agent, I want to be able to add flights to a travel package, so that I can provide a comprehensive itinerary to my customers.</td>
+      <td>Integrate with a flight booking API to retrieve flight information.</td>
+      <td>0:15</td>
+      <td>20th May</td>
+      <td>Pradheep</td>
+    </tr>
+
 </table>
 <br><br>
-<ul>
-  <li>
-    <span>RISKS AND RISK MANAGEMENT</span>
-  </li>
-</ul>
+
 </body>
 </html>
