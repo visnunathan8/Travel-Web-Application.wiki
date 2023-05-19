@@ -636,3 +636,20 @@ M5 | Sunitha | 6 | 4 | 2 | 1 | 5 | 2 | 4 | 5 | 2
 
 </body>
 </html>
+
+<html><body>
+<!--StartFragment--><br / id="docs-internal-guid-b5b53e86-7fff-399f-baa2-3ba23090580a"><ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:disc;font-size:13.999999999999998pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:13.999999999999998pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">RISKS AND RISK MANAGEMENT</span></p></li></ul><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Risk ID | Description | Plan
+-- | -- | --
+1 | Conducting preliminary research requires a significant amount of time | Speeding up the research process and learning new technologies by focusing on understanding the core concepts and fundamentals before diving into complex topics.
+2 | Understanding GitHub Repository | We utilized online tutorials, documentation, and video courses specifically tailored to GitHub to learn their features and workflows effectively.
+3 | Collaboration Risks | Version Control Conflicts: We plan to establish a clear branching strategy in Git, communicate changes effectively among team members, and resolve conflicts promptly.Communication and Coordination: We plan utilize project management tool(GitHub), conduct regular meetings, and maintain proper documentation to facilitate effective collaboration.
+4 | Security Risks | We plan to implement password encryption and session handling managements.
+5 | Performance Risks | Client-Side Performance: We plan to optimize the Angular application by reducing unnecessary requests, lazy loading modules, and implementing caching strategies.Server-Side Performance: We plan to optimize Spring Boot application by applying caching mechanisms, using efficient database queries, and utilizing appropriate server configurations.
+6 | Compatibility Risks | Browser Compatibility: We plan to test the application on multiple browsers and versions to ensure cross-browser compatibility. Device Compatibility: We plan to test the application on different devices, screen sizes, and resolutions to ensure a responsive design.
+7 | Managing Increasing Complexity of Code | We plan to practice code refactoring and maintain coding standards to keep the codebase clean and understandable.Also we plan to implement unit tests and integration tests to ensure that adding new functionalities does not break existing code.
+
+</div><br /><!--EndFragment-->
+</body>
+</html>
