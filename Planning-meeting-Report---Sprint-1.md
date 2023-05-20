@@ -106,7 +106,7 @@
 • GitHub ID: paulalago, email tied to GitHub: (paula.lago@concordia.ca). <br>
 • GitHub ID: Gr33nMayhem, email tied to GitHub: (azharali.khaked@mail.concordia.ca). <br>
 • GitHub ID: visnunathan8, email tied to GitHub: (rocketvisnu@gmail.com). <br>
-• GitHub ID: ShrawanSai, email tied to GitHub: (msaishrawan@gmail.com).<br>
+• GitHub ID: PradheepShankarSE, email tied to GitHub: (pradheep.shankar@mail.concordia.ca).<br>
 • GitHub ID: Sharanyu, email tied to GitHub: (sharanyu@hotmail.com).<br>
 • GitHub ID: kin-kins, email tied to GitHub: (K.ashu403@gmail.com).
 <br><br>
