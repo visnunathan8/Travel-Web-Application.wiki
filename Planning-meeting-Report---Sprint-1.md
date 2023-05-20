@@ -107,8 +107,8 @@
 • GitHub ID: Gr33nMayhem, email tied to GitHub: (azharali.khaked@mail.concordia.ca). <br>
 • GitHub ID: visnunathan8, email tied to GitHub: (rocketvisnu@gmail.com). <br>
 • GitHub ID: PradheepShankarSE, email tied to GitHub: (pradheep.shankar@mail.concordia.ca).<br>
-• GitHub ID: Hani Saravanan, email tied to GitHub: (hanisaravanan@gmail.com).<br>
-• GitHub ID: Jothi Basu LKV, email tied to GitHub: (jothibasulkv01@gmail.com).<br>
+• GitHub ID: hannaa12, email tied to GitHub: (hanisaravanan@gmail.com).<br>
+• GitHub ID: jothibasulkv01, email tied to GitHub: (jothibasulkv01@gmail.com).<br>
 • GitHub ID: SunithaGeorgee, email tied to GitHub: (SU_GEO@live.concordia.ca).
 <br><br>
 
