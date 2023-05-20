@@ -109,7 +109,7 @@
 • GitHub ID: PradheepShankarSE, email tied to GitHub: (pradheep.shankar@mail.concordia.ca).<br>
 • GitHub ID: Sharanyu, email tied to GitHub: (sharanyu@hotmail.com).<br>
 • GitHub ID: kin-kins, email tied to GitHub: (K.ashu403@gmail.com).<br>
-• GitHub ID: SunithaGeorgee, email tied to GitHub: (SU_GEO@live.concordia.ca)
+• GitHub ID: SunithaGeorgee, email tied to GitHub: (SU_GEO@live.concordia.ca).
 <br><br>
 
 [![PaulaLago][contributors-shield1]][contributors-url1]
