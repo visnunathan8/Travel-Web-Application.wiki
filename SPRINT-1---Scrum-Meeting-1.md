@@ -12,22 +12,20 @@
 ***
 
 ### Action Items:
-* **Visnu:** Completed working on the class diagram. Started working on user story 1 - creating UI component to display newly created travel package.
-**Time spent:** 4 hours **Status completion:** 80%
 
-* **Basu:** Completed working on the use case diagram. Started working on user story 2 - updating the itinerary UI component to display the added flights. **Status completion:** 60%   **Time spent:** 4 hours
+* **Visnu:** Completed working on the class diagram. Started working on user story 1 - creating UI component to display newly created travel package. <br>
+  _**Time spent:**_ 4 hours <br> _**Status completion:**_ 80%
 
-* **Hani:** The completed task of user story 1 - implementing backend logic to save the travel package data in the database. Started working on user story 2 - designing a UI component to select and add flights to the travel package.**Time spent:** 5 hours **Status completion:** 20%
+* **Basu:** Completed working on the use case diagram. Started working on user story 2 - updating the itinerary UI component to display the added flights.<br> _**Time spent:**_ 4 hours <br> _**Status completion:**_ 60%   
 
-* **Pradheep:** Completed working on the business model diagram. Started working on user story 2 - integrating with a flight booking API to retrieve flight information.**Time spent:** 5 hours **Status completion:** 80%
+* **Hani:** The completed task of user story 1 - implementing backend logic to save the travel package data in the database. Started working on user story 2 - designing a UI component to select and add flights to the travel package.<br>_**Time spent:**_ 5 hours <br>_**Status completion:**_ 20%
 
-* **Sunitha:** Completed working on user story 1 - designing database schema and creating a form for entering travel package details. Started working on user story 2 - implementing backend logic to associate flights for travel packages.**Time spent:** 5 hours **Status completion:** 20%
+* **Pradheep:** Completed working on the business model diagram. Started working on user story 2 - integrating with a flight booking API to retrieve flight information.<br>_**Time spent:**_ 5 hours <br>_**Status completion:**_ 80%
+
+* **Sunitha:** Completed working on user story 1 - designing database schema and creating a form for entering travel package details. Started working on user story 2 - implementing backend logic to associate flights for travel packages.<br>_**Time spent:**_ 5 hours<br> _**Status completion:**_ 20%
 
 ### Defects reported: NONE
-
-
-
-
+ 
 
 
 
