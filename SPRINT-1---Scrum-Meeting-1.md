@@ -7,7 +7,7 @@
 ### Date: 20th May 2023
 ### Time: 10 am to 10:15 am
 ### Location: Google Meet (online) - https://meet.google.com/zya-jbjb-yco
-### Participants: Visnu, Basu, Hani, Pradheep, Sunitha
+### Participants: Visnunathan, Basu, Hani, Pradheep, Sunitha
 
 ***
 
