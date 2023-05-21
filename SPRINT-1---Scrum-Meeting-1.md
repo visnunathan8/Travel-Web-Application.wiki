@@ -13,7 +13,7 @@
 
 ### Action Items:
 
-* **Visnu:** Completed working on the class diagram. Started working on user story 1 - creating UI component to display newly created travel package. <br>
+* **Visnunathan:** Completed working on the class diagram. Started working on user story 1 - creating UI component to display newly created travel package. <br>
   _**Time spent:**_ 4 hours <br> _**Status completion:**_ 80%
 
 * **Basu:** Completed working on the use case diagram. Started working on user story 2 - updating the itinerary UI component to display the added flights.<br> _**Time spent:**_ 4 hours <br> _**Status completion:**_ 60%   
