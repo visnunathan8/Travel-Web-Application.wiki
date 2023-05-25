@@ -1,5 +1,7 @@
 <img width="1239" alt="Screenshot 2023-05-19 at 7 44 51 PM" src="https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/assets/30067377/0a2e5b57-3699-453f-9352-01d90e62523c">
 
+***
+
 # SPRINT 1 - Planning Meeting Report
 
 ## Meeting Agenda
@@ -7,6 +9,8 @@
 ### Date: 18th May 2023
 ### Time: 10 am
 ### Location: Google Meet (online) - https://meet.google.com/zya-jbjb-yco
+
+***
 
 ### 1. Welcome
 
