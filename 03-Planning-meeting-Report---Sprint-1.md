@@ -85,7 +85,7 @@
 
 # RESULTS OF ESTIMATION TASK
 
-<img width="1239" alt="Screenshot 2023-05-19 at 8 08 20 PM" src="https://github.com/visnunathan8/Zoho-Taxi-booking-Application/assets/30067377/bb04da67-a73f-4997-b890-d97f115e460e">
+<img width="1239" alt="Screenshot 2023-05-19 at 8 12 14 PM" src="https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/assets/133191668/949dbca3-bcb2-49fe-a244-7dc2bb3f802b">
 
 # HOURS COMMITTED BY EACH MEMBER
 
@@ -94,9 +94,348 @@
 # SPRINT BACKLOG WITH TASK BREAKDOWN
 
 
-<img width="1239" alt="Screenshot 2023-05-19 at 8 11 11 PM" src="https://github.com/visnunathan8/Zoho-Taxi-booking-Application/assets/30067377/9a7e4a99-3928-479a-a5fa-78ee092aa1c5">
-<img width="1239" alt="Screenshot 2023-05-19 at 8 11 34 PM" src="https://github.com/visnunathan8/Zoho-Taxi-booking-Application/assets/30067377/e0a808d4-b8b8-4c46-9afd-20a15107ea85">
-<img width="1239" alt="Screenshot 2023-05-19 at 8 11 50 PM" src="https://github.com/visnunathan8/Zoho-Taxi-booking-Application/assets/30067377/b5868aee-3cac-41ad-a8a8-68ffbbd59bee">
+<html>
+<head>
+</head>
+<body>
+<table>
+  <thead>
+    <tr>
+      <th>Item ID</th>
+      <th>Story</th>
+      <th>Task</th>
+      <th>Estimated time to complete (in hrs)</th>
+      <th>Deadline</th>
+      <th>Responsible member</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center;">1</td>
+      <td style="text-align: center;">As a travel Agent, I want to be able to create a new travel package, so that I am able to offer it to my customers.</td>
+      <td style="text-align: center;">Design database schema for travel packages.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">19th May</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Create a form for entering travel package details.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">19th May</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to save the travel package data in the database.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">19th May</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Create a UI component to display the newly created travel package.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">2</td>
+      <td style="text-align: center;">As a travel Agent, I want to be able to add flights to a travel package, so that I can provide a comprehensive itinerary to my customers.</td>
+      <td style="text-align: center;">Integrate with a flight booking API to retrieve flight information.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Design a UI component to select and add flights to the travel package.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to save the travel package data in the database.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Update the itinerary UI component to display the added flights.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+ <tr>
+      <td style="text-align: center;">3</td>
+      <td style="text-align: center;">As a travel Agent, I want to be able to add hotels to a travel package, so that I can provide a comprehensive itinerary to my customers.</td>
+      <td style="text-align: center;">Integrate with a hotel booking API to retrieve hotel information.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Design a UI component to select and add hotels to the travel package.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to associate hotels with the travel package.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Update the itinerary UI component to display the added hotels.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+ <tr>
+      <td style="text-align: center;">4</td>
+      <td style="text-align: center;">As a travel Agent, I want to be able to add extra curricular activities to a travel package, so that I can provide a comprehensive itinerary to my customers.</td>
+      <td style="text-align: center;">Define a list of available extra-curricular activities.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Design a UI component to select and add activities to the travel package.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to associate activities with the travel package.</td>
+      <td style="text-align: center;">0:45</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Update the itinerary UI component to display the added activities.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">5</td>
+      <td style="text-align: center;">As a travel Agent, I want to be able to modify travel packages so that I can make the necessary changes according to the customer's needs.</td>
+      <td style="text-align: center;">Design a form to edit travel package details.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">21st May</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement back-end logic to update the travel package in the database.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">21st May</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Update the UI component to reflect the modified travel package.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">21st May</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">6</td>
+      <td style="text-align: center;">As a travel Agent, I want to be able to search travel packages so that I can make the necessary changes to it.</td>
+      <td style="text-align: center;">Design a search interface for travel packages.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement back-end logic to retrieve matching travel packages.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">20th May</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Display the search results in a UI component.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">21st May</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+ <tr>
+      <td style="text-align: center;">7</td>
+      <td style="text-align: center;">As a travel agent, I want to be able to delete travel packages that I might not offer to my customers.</td>
+      <td style="text-align: center;">Implement a delete functionality for travel packages.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">21st May</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Prompt for confirmation before deleting a travel package.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">21st May</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Update the UI component to remove the deleted travel package.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">21st May</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+ <tr>
+      <td style="text-align: center;">8</td>
+      <td style="text-align: center;">As a customer, I want to be able to create a new user account, so that I can access personalized services and manage my bookings.</td>
+      <td style="text-align: center;">Design a registration form for customers to create user accounts.</td>
+      <td style="text-align: center;">1:30</td>
+      <td style="text-align: center;">23rd May</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement back-end logic to store user account information in the database.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">24th May</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">9</td>
+      <td style="text-align: center;">As a customer, I want to be able to log into my user account using secure authentication, so that I can access my profile and booking information.</td>
+      <td style="text-align: center;">Design a login form for customers to enter their credentials.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">24th May</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement authentication mechanisms (username, password, social login) to verify user credentials.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">24th May</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Create a user session to maintain authentication state.</td>
+      <td style="text-align: center;">1:30</td>
+      <td style="text-align: center;">24th May</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+ <tr>
+<tr>
+      <td style="text-align: center;">10</td>
+      <td style="text-align: center;">As a travel agent, I want to be able to create a new agent account, so that I can access additional features and assist customers in their bookings.</td>
+      <td style="text-align: center;">Design a registration form for travel agents to create agent accounts.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">25th May</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement back-end logic to store agent account information in the database.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">25th May</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">11</td>
+      <td style="text-align: center;">As a travel agent, I want to be able to log into my agent account and access exclusive features and customer booking information.</td>
+      <td style="text-align: center;">Design a login form for travel agents to enter their credentials.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">24th May</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement authentication mechanisms for travel agents.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">25th May</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Create an agent session to maintain authentication state.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">25th May</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to retrieve and display exclusive features and customer booking information for travel agents.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">25th May</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">12</td>
+      <td style="text-align: center;">As an admin, I want to implement security measures, such as password encryption and session management, to protect user accounts from unauthorized access.</td>
+      <td style="text-align: center;">Research and choose a secure encryption algorithm.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">26th May</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement password encryption for user and agent account creation.</td>
+      <td style="text-align: center;">1:30</td>
+      <td style="text-align: center;">26th May</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement secure session management to prevent unauthorized access to user accounts.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">26th May</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Conduct regular security audits and updates to ensure ongoing protection.</td>
+      <td style="text-align: center;">continuous</td>
+      <td style="text-align: center;">ongoing</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+</tbody>
+</table>
+</body>
+</html>
+
 
 
 # RISKS AND RISK MANAGEMENT
@@ -124,4 +463,10 @@
 
 [contributors-url1]:[https://github.com/AhmedAlagha1418](https://github.com/paulalago)
 [contributors-url2]: [https://github.com/mahdihosseini](https://github.com/Gr33nMayhem)
+
+
+
+
+
+
 
