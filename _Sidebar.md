@@ -14,4 +14,6 @@
 
 * [SCRUM 3](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/SPRINT-1-Scrum-Meeting-3)
 
-* [DESIGN](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/DESIGN)
+* [DESIGN](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/DESIGN) 
+
+* [SPRINT REVIEW](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/SPRINT-REVIEW)
