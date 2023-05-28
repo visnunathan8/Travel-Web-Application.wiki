@@ -17,3 +17,5 @@
 * [DESIGN](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/DESIGN) 
 
 * [SPRINT REVIEW](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/SPRINT-REVIEW)
+
+* [SPRINT RETROSPECTIVE](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/Sprint-Retrospective) 
