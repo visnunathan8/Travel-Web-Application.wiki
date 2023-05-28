@@ -19,7 +19,10 @@
   <img src="https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/assets/133191668/5e1d25d8-4b57-4936-b9c9-495555b02200">
 </p>
 
+## Architecture
 
-
+<p align="center">
+  <img src="https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/assets/133191668/a05fc626-58e1-4cd1-b9e6-1092a5467e15">
+</p>
 
 
