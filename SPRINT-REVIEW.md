@@ -6,8 +6,8 @@
 
 ## Meeting Agenda
 
-### Date: 18th May 2023
-### Time: 10 am
+### Date: 27th May 2023
+### Time: 10 pm to 10:15 pm
 ### Location: Google Meet (online) - https://meet.google.com/zya-jbjb-yco
 
 ***
