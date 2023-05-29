@@ -6,4 +6,4 @@
 <img width="1520" alt="Screenshot 2023-05-19 at 8 33 05 PM" src="https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/assets/30067377/b607a08d-2b19-461d-a23b-60542a453ed5">
 
 
-Link to the Deployed Application : https://extraordinary-granita-a5fd40.netlify.app/
+# Link to the Deployed Application : https://extraordinary-granita-a5fd40.netlify.app/
