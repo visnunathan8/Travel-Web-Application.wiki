@@ -8,13 +8,13 @@
 
 * [PLANNING](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/Planning-Meeting-Report-SPRINT-1)
 
+* [DESIGN](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/DESIGN) 
+
 * [SCRUM 1](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/SPRINT-1---Scrum-Meeting-1)
 
 * [SCRUM 2](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/SPRINT-1-Scrum-Meeting-2)
 
 * [SCRUM 3](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/SPRINT-1-Scrum-Meeting-3)
-
-* [DESIGN](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/DESIGN) 
 
 * [SPRINT REVIEW](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/SPRINT-REVIEW)
 
