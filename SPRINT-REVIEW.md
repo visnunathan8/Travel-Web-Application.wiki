@@ -26,7 +26,7 @@ The purpose of the Sprint Review Meeting was to review the progress made during 
 ***
 
 ## Review of Sprint Goals
-During Sprint 1, as planned, the main objective was setting the requirements for Epic 1 and 6 and designing and completing the implementation. The user stories created are tabulated in the Table shown below. They have been rated for priority and difficulty on a 3-point basis (Low/Moderate/High).
+During Sprint 1, as planned, the main objective was setting the requirements for the project using user stories and design and completing the implementation of  epics 1 and 6. The user stories created are tabulated in Table 1 as shown below. They have been rated for priority and difficulty on a 3-point basis (Low/Moderate/High).
 
 ### (a) Epic 1: Package Management
 
@@ -95,7 +95,217 @@ During Sprint 1, as planned, the main objective was setting the requirements for
 </body>
 </html>
 
-### (b) Epic 6: User Account Management
+### (b) Epic 2: Booking Management
+
+<html>
+<head>
+</head>
+<body>
+<table>
+  <thead>
+    <tr>
+      <th>S.No</th>
+      <th>User Stories</th>
+      <th>Priority</th>
+      <th>Difficulty</th> 
+    </tr>
+  </thead>
+  <tbody>
+ <tr>
+      <td style="text-align: center;">1</td>
+      <td style="text-align: center;">As a customer, I want to be able to create a booking for a travel package, so that I can secure my reservation.</td>
+      <td style="text-align: center;">High</td>
+      <td style="text-align: center;">Moderate</td>
+    </tr>
+
+<tr>
+      <td style="text-align: center;">2</td>
+      <td style="text-align: center;">As a customer, I want to be able to provide payment information and complete the booking process online, so that I can conveniently confirm my reservation.</td>
+      <td style="text-align: center;">Low</td>
+      <td style="text-align: center;">Moderate</td>
+    </tr>
+
+<tr>
+      <td style="text-align: center;">3</td>
+      <td style="text-align: center;">As a customer, I want to be able to modify a booking for a travel package, so that I can change my reservation.</td>
+      <td style="text-align: center;">High</td>
+      <td style="text-align: center;">Moderate</td>
+    </tr>
+
+<tr>
+      <td style="text-align: center;">4</td>
+      <td style="text-align: center;">As a customer, I want to be able to view my bookings, so that I can keep track of my travel arrangements.</td>
+      <td style="text-align: center;">High</td>
+      <td style="text-align: center;">Moderate</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">5</td>
+      <td style="text-align: center;">As a travel agent, I want to be able to view and manage all customer bookings, so that I can provide assistance and support when needed.</td>
+      <td style="text-align: center;">High</td>
+      <td style="text-align: center;">Moderate</td>
+    </tr>
+
+<tr>
+      <td style="text-align: center;">6</td>
+      <td style="text-align: center;">As a travel agent, I want to be able to cancel customer bookings, so that I can provide assistance and support when needed.</td>
+      <td style="text-align: center;">High</td>
+      <td style="text-align: center;">Moderate</td>
+    </tr>
+</tbody>
+</table>
+</body>
+</html>
+
+### (c) Epic 3: Agent Management
+
+<html>
+<head>
+</head>
+<body>
+<table>
+  <thead>
+    <tr>
+      <th>S.No</th>
+      <th>User Stories</th>
+      <th>Priority</th>
+      <th>Difficulty</th> 
+    </tr>
+  </thead>
+  <tbody>
+ <tr>
+      <td style="text-align: center;">1</td>
+      <td style="text-align: center;">As the admin, I want to be able to create a new travel agent, so that I can effectively manage the agent’s information.</td>
+      <td style="text-align: center;">High</td>
+      <td style="text-align: center;">Moderate</td>
+    </tr>
+
+<tr>
+      <td style="text-align: center;">2</td>
+      <td style="text-align: center;">As the admin, I want to be able to modify agent accounts so that I can easily update and maintain their account details.</td>
+      <td style="text-align: center;">Moderate</td>
+      <td style="text-align: center;">Moderate</td>
+    </tr>
+
+<tr>
+      <td style="text-align: center;">3</td>
+      <td style="text-align: center;">As the admin, I want to be able to create a report, so that I can generate comprehensive reports on agent activities and package bookings.</td>
+      <td style="text-align: center;">High</td>
+      <td style="text-align: center;">Moderate</td>
+    </tr>
+
+<tr>
+      <td style="text-align: center;">4</td>
+      <td style="text-align: center;">As the admin, I want to view reports on bookings and revenue so that I can analyze the performance of agents and make informed decisions.</td>
+      <td style="text-align: center;">Moderate</td>
+      <td style="text-align: center;">High</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">5</td>
+      <td style="text-align: center;">As the admin, I want to generate notifications so that agents can receive timely updates on package bookings, cancellations, and other important events.</td>
+      <td style="text-align: center;">Low</td>
+      <td style="text-align: center;">Moderate</td>
+    </tr>
+
+<tr>
+      <td style="text-align: center;">6</td>
+      <td style="text-align: center;">As the admin, I want to send notifications to customers and agents so that I can keep them informed about important updates and changes.</td>
+      <td style="text-align: center;">Low</td>
+      <td style="text-align: center;">Moderate</td>
+    </tr>
+</tbody>
+</table>
+</body>
+</html>
+
+### (d) Epic 4: Custom package creation
+
+<html>
+<head>
+</head>
+<body>
+<table>
+  <thead>
+    <tr>
+      <th>S.No</th>
+      <th>User Stories</th>
+      <th>Priority</th>
+      <th>Difficulty</th> 
+    </tr>
+  </thead>
+  <tbody>
+ <tr>
+      <td style="text-align: center;">1</td>
+      <td style="text-align: center;">As a customer, I want to be able to create a new custom package, so that I can customize packages according to my needs.</td>
+      <td style="text-align: center;">High</td>
+      <td style="text-align: center;">Moderate</td>
+    </tr>
+
+<tr>
+      <td style="text-align: center;">2</td>
+      <td style="text-align: center;">As a customer, I want to be able to add and modify flights to the custom package, so that I can set a travel itinerary according to my needs.</td>
+      <td style="text-align: center;">Moderate</td>
+      <td style="text-align: center;">Low</td>
+    </tr>
+
+<tr>
+      <td style="text-align: center;">3</td>
+      <td style="text-align: center;">As a customer, I want to be able to add and modify hotels to the custom package, so that I can set a travel itinerary according to my needs.</td>
+      <td style="text-align: center;">Moderate</td>
+      <td style="text-align: center;">Low</td>
+    </tr>
+
+<tr>
+      <td style="text-align: center;">4</td>
+      <td style="text-align: center;">As a customer, I want to be able to add and modify extra curricular activities to the custom package, so that I can set a travel itinerary according to my needs.</td>
+      <td style="text-align: center;">Moderate</td>
+      <td style="text-align: center;">Low</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">5</td>
+      <td style="text-align: center;">As a customer, I want to be able to view the cost of the custom package based on the selected components.</td>
+      <td style="text-align: center;">Moderate</td>
+      <td style="text-align: center;">High</td>
+    </tr>
+
+<tr>
+      <td style="text-align: center;">6</td>
+      <td style="text-align: center;">As a customer, I want to store and delete custom packages that I created.</td>
+      <td style="text-align: center;">Moderate</td>
+      <td style="text-align: center;">High</td>
+    </tr>
+</tbody>
+</table>
+</body>
+</html>
+
+### (e) Epic 5: Payment processing
+
+<html>
+<head>
+</head>
+<body>
+<table>
+  <thead>
+    <tr>
+      <th>S.No</th>
+      <th>User Stories</th>
+      <th>Priority</th>
+      <th>Difficulty</th> 
+    </tr>
+  </thead>
+  <tbody>
+ <tr>
+      <td style="text-align: center;">1</td>
+      <td style="text-align: center;">As the admin, I want to be able to accept payments from the travel agents and customers.</td>
+      <td style="text-align: center;">Moderate</td>
+      <td style="text-align: center;">High</td>
+    </tr>
+</tbody>
+</table>
+</body>
+</html>
+
+### (f) Epic 6: User Account Management
 
 <html>
 <head>
@@ -159,7 +369,7 @@ During Sprint 1, as planned, the main objective was setting the requirements for
 ***
 
 ## Review of Tasks Completed
-Out of the six epics, it was decided that epics 1 and 6 will be implemented in Sprint 1. During the review meeting, it was concluded that all the user stories of Table (a) and Table (b) were implemented in full. Therefore, the status of the tasks based on selected user stories to be implemented is shown in the table below.
+Out of the six epics, it was decided that epics 1 and 6 will be implemented in Sprint 1. During the review meeting, it was concluded that all the user stories of Table (a) and Table (f) were implemented in full. Therefore, the status of the tasks based on selected user stories to be implemented is as shown in the table below,
 
 <html>
 <head>
