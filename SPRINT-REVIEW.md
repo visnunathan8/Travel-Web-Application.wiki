@@ -649,6 +649,7 @@ Visnu is able to add hotels, flights, and activities to create a new travel pack
 * **Admin**:
 Admin has a set username and password that can be used to log in. On logging in, the application displays a welcome message “HELLO ADMIN”.
 
+The websitte is hosted at  https://647532e4bf49b766083a6f73--extraordinary-granita-a5fd40.netlify.app/
 
 ***
 
