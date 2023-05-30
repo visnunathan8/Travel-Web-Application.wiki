@@ -140,3 +140,422 @@ M5 | Sunitha | 3 | 5 | 2 | 5 | 3 | 5 | 1 | 3 | 4
 
 ## SPRINT BACKLOG WITH TASK BREAKDOWN
 
+<html>
+<head>
+</head>
+<body>
+<table>
+  <thead>
+    <tr>
+      <th>Item ID</th>
+      <th>Story</th>
+      <th>Task</th>
+      <th>Estimated time to complete (in hrs)</th>
+      <th>Deadline</th>
+      <th>Responsible member</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center;">1</td>
+      <td style="text-align: center;">As a new customer, when I complete the signup process, I want to be redirected to the login page so that I can login to my account.</td>
+      <td style="text-align: center;">Design a signup form for new customers to enter their information.</td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Completed</td>
+      <td style="text-align: center;"></td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to validate and store customer signup data.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">30th May</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Redirect the customer to the login page upon successful signup.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">30th May</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+ <tr>
+      <td style="text-align: center;">2</td>
+      <td style="text-align: center;">As a customer attempting to log in, I want to be notified if my login attempt fails so that I can receive feedback on what went wrong.</td>
+      <td style="text-align: center;">Design a login form for customers to enter their credentials.</td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Completed</td>
+      <td style="text-align: center;"></td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to verify customer login credentials.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">30th May</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Provide error messages or notifications for failed login attempts.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">30th May</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+ <tr>
+      <td style="text-align: center;">3</td>
+      <td style="text-align: center;">As an admin, I want to be able to validate inputs for signing up so that I can make sure that all the necessary information is provided correctly.</td>
+      <td style="text-align: center;">Define the required fields and validation rules for the signup form.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">31st May</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement client-side validation to ensure data integrity.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">31st May</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement server-side validation to handle data validation on the back-end.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">31st May</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+ <tr>
+      <td style="text-align: center;">4</td>
+      <td style="text-align: center;">As a customer, I want to be able to search for different components within the application so that I can find the desired information efficiently.</td>
+      <td style="text-align: center;">Design a search interface within the application.</td>
+      <td style="text-align: center;">0:45</td>
+      <td style="text-align: center;">31st May</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement search functionality based on component types (packages, flights, hotels, activities).</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">1st June</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Display search results in a user-friendly manner.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">1st June</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+ <tr>
+      <td style="text-align: center;">5</td>
+      <td style="text-align: center;">As a customer, I want to be able to create a booking for a travel package, so that I can secure my reservation.</td>
+      <td style="text-align: center;">Design a booking form with necessary input fields.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">1st June</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to create and store the booking information in the database.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">1st June</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Provide a confirmation message upon successful booking.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">2nd June</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">6</td>
+      <td style="text-align: center;">As a customer, I want to be able to provide payment information and complete the booking process online, so that I can conveniently confirm my reservation.</td>
+      <td style="text-align: center;">Design a payment form to collect payment details from the customer.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">2nd June</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">7</td>
+      <td style="text-align: center;">As a customer, I want to be able to modify a booking for a travel package, so that I can change my reservation.</td>
+      <td style="text-align: center;">Design a booking modification interface with editable fields.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">3rd June</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to handle customer requests for booking modifications.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">3rd June</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Update the booking information in the database based on the customer's changes.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">3rd June</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">8</td>
+      <td style="text-align: center;">As a customer, I want to be able to view my bookings, so that I can keep track of my travel arrangements.</td>
+      <td style="text-align: center;">Design a user bookings page to display the customer's bookings.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">3rd June</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to retrieve and display the customer's bookings.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">3rd June</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Provide options to view booking details and any relevant updates or changes.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">3rd June</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">9</td>
+      <td style="text-align: center;">As a travel agent, I want to be able to view and manage all customer bookings, so that I can provide assistance and support when needed.</td>
+      <td style="text-align: center;">Design an admin bookings management interface for travel agents.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">4th June</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to retrieve and display all customer bookings.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">4th June</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Provide options to view, modify, and cancel customer bookings from the admin interface.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">4th June</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">10</td>
+      <td style="text-align: center;">As a travel agent, I want to be able to cancel customer bookings, so that I can provide assistance and support when needed.</td>
+      <td style="text-align: center;">Implement a cancellation mechanism in the admin interface for customer bookings.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">4th June</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Update the booking status in the database to reflect the cancellation</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">4th June</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Notify the customer about the cancellation and any applicable refund or changes.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">4th June</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">11</td>
+      <td style="text-align: center;">As a customer, I want to be able to create a new custom package, so that I can customize packages according to my needs.</td>
+      <td style="text-align: center;">Design a custom package creation interface with options for selecting flights, hotels, and activities.</td>
+      <td style="text-align: center;">0:45</td>
+      <td style="text-align: center;">4th June</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to handle the creation of custom packages and store them in the database.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">4th June</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Provide a confirmation message upon successful creation of the custom package.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">4th June</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">12</td>
+      <td style="text-align: center;">As a customer, I want to be able to add and modify flights to the custom package, so that I can set a travel itinerary according to my needs.</td>
+      <td style="text-align: center;">Design a UI component to display available flights for selection./td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">5th June</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to retrieve and display flights for the customer to choose from.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">5th June</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Allow the customer to add and modify flights in the custom package.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">5th June</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">13</td>
+      <td style="text-align: center;">As a customer, I want to be able to add and modify hotels to the custom package, so that I can set a travel itinerary according to my needs.</td>
+      <td style="text-align: center;">Design a UI component to display available hotels for selection.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">5th June</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to retrieve and display hotels for the customer to choose from.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">5th June</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Allow the customer to add and modify hotels in the custom package.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">5th June</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">14</td>
+      <td style="text-align: center;">As a customer, I want to be able to add and modify extra curricular activities to the custom package, so that I can set a travel itinerary according to my needs.</td>
+      <td style="text-align: center;">Design a UI component to display available extra-curricular activities.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">5th June</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to retrieve and display activities for the customer to choose from.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">5th June</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Allow the customer to add and modify activities in the custom package.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">5th June</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">15</td>
+      <td style="text-align: center;">As a customer, I want to be able to view the cost of the custom package based on the selected components.</td>
+      <td style="text-align: center;">Implement backend logic to calculate the total cost of the custom package based on the selected flights, hotels, and activities.</td>
+      <td style="text-align: center;">1:30</td>
+      <td style="text-align: center;">6th June</td>
+      <td style="text-align: center;">Basu</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Update the UI to display the calculated cost to the customer.</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">6th June</td>
+      <td style="text-align: center;">Visnu</td>
+    </tr>
+<tr>
+      <td style="text-align: center;">16</td>
+      <td style="text-align: center;">As a customer, I want to store and delete custom packages that I created.</td>
+      <td style="text-align: center;">Design a UI component to display the list of custom packages created by the customer.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">6th June</td>
+      <td style="text-align: center;">Hani</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Implement backend logic to store the customer's custom packages in their account or database.</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">6th June</td>
+      <td style="text-align: center;">Sunitha</td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;"></td>
+      <td style="text-align: center;">Provide an option for the customer to delete custom packages.</td>
+      <td style="text-align: center;">0:15</td>
+      <td style="text-align: center;">6th June</td>
+      <td style="text-align: center;">Pradheep</td>
+    </tr>
+
+## RISKS AND RISK MANAGEMENT
+
+<html><body>
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-0dbd9e47-7fff-a8bc-2a25-49986191a288">
+
+Risk ID | Description | Plan
+-- | -- | --
+1 | Conducting preliminary research requires a significant amount of time | Speeding up the research process and learning new technologies by focusing on understanding the core concepts and fundamentals before diving into complex topics.
+2 | Understanding GitHub Repository | We utilized online tutorials, documentation, and video courses specifically tailored to GitHub to learn their features and workflows effectively.
+3 | Collaboration Risks | Version Control Conflicts: We plan to establish a clear branching strategy in Git, communicate changes effectively among team members, and resolve conflicts promptly.Communication and Coordination: We plan utilize project management tool(GitHub), conduct regular meetings, and maintain proper documentation to facilitate effective collaboration.
+4 | Security Risks | We plan to implement password encryption and session handling managements.
+5 | Performance Risks | Client-Side Performance: We plan to optimize the Angular application by reducing unnecessary requests, lazy loading modules, and implementing caching strategies.Server-Side Performance: We plan to optimize Spring Boot application by applying caching mechanisms, using efficient database queries, and utilizing appropriate server configurations.
+6 | Compatibility Risks | Browser Compatibility: We plan to test the application on multiple browsers and versions to ensure cross-browser compatibility. Device Compatibility: We plan to test the application on different devices, screen sizes, and resolutions to ensure a responsive design.
+7 | Managing Increasing Complexity of Code | We plan to practice code refactoring and maintain coding standards to keep the codebase clean and understandable.Also we plan to implement unit tests and integration tests to ensure that adding new functionalities does not break existing code.
+
+</div><!--EndFragment-->
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
