@@ -4,8 +4,6 @@
 
 # Sprint 1 Retrospective 
 
-## Meeting Agenda
-
 ### Duration: 18th May 2023 to 26th May 2023
 
 ***
