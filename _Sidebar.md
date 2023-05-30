@@ -21,3 +21,5 @@
 * [SPRINT RETROSPECTIVE](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/Sprint-Retrospective) 
 
 **SPRINT 2**
+
+* [PLANNING] (https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/Planning-meeting-report-sprint-2)
