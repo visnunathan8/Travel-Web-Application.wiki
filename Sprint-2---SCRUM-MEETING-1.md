@@ -24,4 +24,4 @@
 
 * **Sunitha:** Completed working on user story 3 - Defined the required fields and validation rules for the signup form and implemented client side validation. Started working on user story 4 - displaying search results in a user-friendly manner.<br>_**Time spent:**_ 5 hours<br> _**Status completion of latest task:**_ 90%
 
-Defects reported: NONE
+**Defects reported: NONE**
