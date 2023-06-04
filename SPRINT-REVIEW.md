@@ -296,7 +296,7 @@ During Sprint 1, as planned, the main objective was setting the requirements for
   <tbody>
  <tr>
       <td style="text-align: center;">1</td>
-      <td style="text-align: center;">As the admin, I want to be able to accept payments from the travel agents and customers.</td>
+      <td style="text-align: center;">As the Customer, I want to be able to make payments for my bookings.</td>
       <td style="text-align: center;">Moderate</td>
       <td style="text-align: center;">High</td>
     </tr>
