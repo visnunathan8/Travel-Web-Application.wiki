@@ -25,3 +25,5 @@
 * [PLANNING](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/Planning-meeting-report-sprint-2)
 
 * [SCRUM 1](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/Sprint-2---SCRUM-MEETING-1)
+
+* [SCRUM 2](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/SPRINT-2---Scrum-meeting-2)
