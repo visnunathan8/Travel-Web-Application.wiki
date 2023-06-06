@@ -63,9 +63,34 @@ _**Alternative Flow: Edit Booking Departure Date**_
 * The system updates the booking record.
  
 ## Wireframes for main use cases
+ Login/Register
 
 <p align="center">
-  <img src="">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/eff5ea2a-f9b3-43c6-ba70-2df281c0587d">
+</p>
+
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/0431556b-3ab9-42b8-ac8a-745d095d5e4b">
+</p>
+
+ Travel Agent Dashboard/Create a new travel package
+
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/a036a934-bb04-4c39-b42f-e982e0d18321">
+</p>
+
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/606af572-32a4-45a8-a69d-a4ab20346df7">
+</p>
+
+Customer Dashboard/Create Booking/Customize Booking
+
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/9c586915-2e5a-4b40-a3ee-ce865eec3651">
+</p>
+
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/3d100061-5588-4c52-9724-580acca7f4ff">
 </p>
 
 ## Software Architecture 
@@ -86,4 +111,6 @@ _**Alternative Flow: Edit Booking Departure Date**_
 <p align="center">
   <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/8fa90ccb-3ac1-4e1d-b01b-779f38e888aa">
 </p>
+
+
 
