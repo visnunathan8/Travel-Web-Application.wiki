@@ -29,3 +29,5 @@
 * [SCRUM 1](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/Sprint-2---SCRUM-MEETING-1)
 
 * [SCRUM 2](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/SPRINT-2---Scrum-meeting-2)
+
+* [SPRINT RETROSPECTIVE](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/sprint-2-retrospective)
