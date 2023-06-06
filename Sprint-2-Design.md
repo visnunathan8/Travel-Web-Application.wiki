@@ -77,8 +77,9 @@ _**Alternative Flow: Edit Booking Departure Date**_
 ## Class Diagram
 
 <p align="center">
-  <img src="">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/bbca2359-e0f6-4d20-9ad8-6508ceb3fe63">
 </p>
+
 
 ## Activity Diagram
 
