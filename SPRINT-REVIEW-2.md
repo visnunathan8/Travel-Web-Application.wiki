@@ -710,4 +710,102 @@ The estimated time during the sprint 2 planning meeting versus the actual time t
 </body>
 </html>
 
+**A Gantt chart of the timeline is also presented**
 
+<p align="center">
+  <img src="">
+</p>
+
+Further, as reported and discussed, on average, the time taken for each of the following activities is as shown below.
+
+## Meetings
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-79059d20-7fff-8867-468e-1dcd8cfc2047"><div dir="ltr" style="margin-left:0pt;" align="center">
+
+Member ID | Recorded time taken (in hrs) | Mean
+-- | -- | --
+M1 | 2.5 | 
+M2 | 3 |
+M3 | 3 | 2.8 hours
+M4 | 2.5|
+M5 | 3 |
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+## Task completion
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-2b4860d8-7fff-c94e-dc28-93406b5f395e"><div dir="ltr" style="margin-left:0pt;" align="center">
+
+Member ID | Recorded time taken (in hrs) | Mean
+-- | -- | --
+M1 | 22 | 
+M2 | 15 |
+M3 | 20 | 18.8 hours 
+M4 | 17 |
+M5 | 20 |
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+## Fixing bugs
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a641c347-7fff-56d5-3ada-6f8724478f0e"><div dir="ltr" style="margin-left:0pt;" align="center">
+
+Member ID | Recorded time taken (in hrs) | Mean
+-- | -- | --
+M1 | 6 | 
+M2 | 7 | 
+M3 | 5 | 6 hours
+M4 | 7 |
+M5 | 5 |
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+## Learning New Technology 
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-ea73398f-7fff-5295-0a89-679da72a01ff"><div dir="ltr" style="margin-left:0pt;" align="center">
+
+Member ID | Recorded time taken (in hrs) | Mean
+-- | -- | --
+M1 | 4 | 
+M2 | 3 |
+M3 | 4 | 3.6 hours
+M4 | 3 |
+M5 | 4 |
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+## Documentation
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a3256e71-7fff-fea8-5e50-06ee3cb3bb3a"><div dir="ltr" style="margin-left:0pt;" align="center">
+
+Member ID | Recorded time taken (in hrs) | Mean
+-- | -- | --
+M1 | 6 | 
+M2 | 5 |
+M3 | 10 | 10 hours
+M4 | 8 |
+M5 | 10 |
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
+
+Therefore, we conclude that Sprint 2 took a total of approximately 40 hours for each member over a period of eight days. Hence, each member put in an average time of about 5 hours every day including all the different activities mentioned above. This was discussed to be exceptional teamwork and an excellent effort and input from the team despite the hurdles and shortcomings that we faced in the middle of the sprint.
