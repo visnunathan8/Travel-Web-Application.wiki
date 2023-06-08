@@ -526,184 +526,184 @@ The estimated time during the sprint 2 planning meeting versus the actual time t
       <td style="text-align: center;">8</td>
       <td style="text-align: center;">As a customer, I want to be able to view my bookings, so that I can keep track of my travel arrangements.</td>
       <td style="text-align: center;">Design a user bookings page to display the customer's bookings.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">1:00</td>
     </tr>
   <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Implement backend logic to retrieve and display the customer's bookings.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">1:30</td>
 </tr>
   <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Provide options to view booking details and any relevant updates or changes.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">1:00</td>
 </tr>
   <tr>
       <td style="text-align: center;">9</td>
       <td style="text-align: center;">As a travel agent, I want to be able to view and manage all customer bookings, so that I can provide assistance and support when needed.</td>
       <td style="text-align: center;">Design an admin bookings management interface for travel agents.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">1:00</td>
     </tr>
   <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Implement backend logic to retrieve and display all customer bookings.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">1:00</td>
     </tr>
  <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Provide options to view, modify, and cancel customer bookings from the admin interface.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">1:00</td>
     </tr>
 <tr>
       <td style="text-align: center;">10</td>
       <td style="text-align: center;">As a travel agent, I want to be able to cancel customer bookings, so that I can provide assistance and support when needed.</td>
       <td style="text-align: center;">Implement a cancellation mechanism in the admin interface for customer bookings.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">1:00</td>
     </tr>
   <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Update the booking status in the database to reflect the cancellation.</td>
       <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">1:30</td>
  </tr>
  <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Notify the customer about the cancellation and any applicable refund or changes.</td>
       <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">1:00</td>
  </tr>
 <tr>
       <td style="text-align: center;">11</td>
       <td style="text-align: center;">As a customer, I want to be able to create a new custom package, so that I can customize packages according to my needs.</td>
       <td style="text-align: center;">Design a custom package creation interface with options for selecting flights, hotels, and activities.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">0:45</td>
+      <td style="text-align: center;">1:30</td>
     </tr>
   <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Implement backend logic to handle the creation of custom packages and store them in the database.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">1:30</td>
     </tr>
  <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Provide a confirmation message upon successful creation of the custom package.</td>
       <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">1:00</td>
     </tr>
  <tr>
       <td style="text-align: center;">12</td>
       <td style="text-align: center;">As a customer, I want to be able to add and modify flights to the custom package, so that I can set a travel itinerary according to my needs.</td>
       <td style="text-align: center;">Design a UI component to display available flights for selection.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">1:00/td>
+      <td style="text-align: center;">2:00</td>
     </tr>
   <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Implement backend logic to retrieve and display flights for the customer to choose from.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">1:30</td>
     </tr>
  <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Allow the customer to add and modify flights in the custom package.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">1:30</td>
     </tr>
 
 <tr>
       <td style="text-align: center;">13</td>
       <td style="text-align: center;">As a customer, I want to be able to add and modify hotels to the custom package, so that I can set a travel itinerary according to my needs.</td>
       <td style="text-align: center;">Design a UI component to display available hotels for selection.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">1:30</td>
     </tr>
   <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Implement backend logic to retrieve and display hotels for the customer to choose from.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">2:00</td>
     </tr>
  <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Allow the customer to add and modify hotels in the custom package.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">1:30</td>
     </tr>
  <tr>
       <td style="text-align: center;">14</td>
       <td style="text-align: center;">As a customer, I want to be able to add and modify extracurricular activities to the custom package, so that I can set a travel itinerary according to my needs.</td>
       <td style="text-align: center;">Design a UI component to display available extra-curricular activities for selection.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">1:30</td>
     </tr>
   <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Implement backend logic to retrieve and display activities for the customer to choose from.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">1:00</td>
     </tr>
  <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Allow the customer to add and modify activities in the custom package.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">1:00</td>
     </tr>
 <tr>
       <td style="text-align: center;">15</td>
       <td style="text-align: center;">As a customer, I want to be able to view the cost of the custom package based on the selected components.</td>
       <td style="text-align: center;">Implement backend logic to calculate the total cost of the custom package based on the selected flights, hotels, and activities.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">1:30</td>
+      <td style="text-align: center;">1:30</td>
     </tr>
   <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Update the UI to display the calculated cost to the customer..</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">1:00</td>
+      <td style="text-align: center;">1:30</td>
     </tr>
  <tr>
       <td style="text-align: center;">16</td>
       <td style="text-align: center;">As a customer, I want to store and delete custom packages that I created.</td>
       <td style="text-align: center;">Design a UI component to display the list of custom packages created by the customer.</td>
-      <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">1:00</td>
     </tr>
   <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Implement backend logic to store the customer's custom packages in their account or database.</td>
-     <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+     <td style="text-align: center;">0:30</td>
+      <td style="text-align: center;">1:00</td>
     </tr>
  <tr>
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Provide an option for the customer to delete custom packages.</td>
       <td style="text-align: center;">0:15</td>
-      <td style="text-align: center;">0:20</td>
+      <td style="text-align: center;">0:30</td>
     </tr>
 </tbody>
 </table>
