@@ -282,3 +282,67 @@ _**UC03: Travel Packages**_
 |No. of Days with string set |Saravanan#0798|Able to input/edit|FAIL|
 |No. of Days with no input ||Throw error message|PASS|
 |No. of Days with only numerical |68|Able to input/edit|PASS|
+
+_**UC04: Hotels**_
+
+|  |  |  |  |
+|-----------------|-----------------|-----------------|-----------------|
+| **Belongs To** | UC02 | **Use Case Name** | Hotels |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
+| **Test Environment** |  | localhost | |
+| **Dependencies** |  | Internet Connection |  |
+|                 |                 | In the flights window |  |
+| **Description** |  |  The user enters HotelName, Location, Price per night, and Amenities are assumed valid.|  |
+| **Inputs** | **Values** | **Expected Output** | **Results** |
+|HotelName with only letters |Staycation|Able to input/edit|PASS||
+|HotelName with special character |Staycation@|Able to input/edit|PASS|
+|HotelName with alphanumerical |Staycation12313|Able to input/edit|PASS|
+|no input Airline name ||Able to input/edit|FAIL|
+|Location name with only letters |Montreal|Able to input/edit|PASS||
+|Location name with special character |Montreal@|Able to input/edit|FAIL|
+|Location name with alphanumerical |Montreal12313|Able to input/edit|FAIL|
+|no input Location name ||Able to input/edit|FAIL|
+|Price per night with alphanumerical set |Saravanan0798|Able to input/edit|FAIL|
+|Price per night with string set |Saravanan#0798|Able to input/edit|FAIL|
+|Price per night with no input ||Throw error message|PASS|
+|Price per night with only numerical |7982|Able to input/edit|PASS|
+|Amenities with alphabetic characters set |Wifi|Able to input/edit|PASS|
+|Amenities with string set |Wifi#0798|Able to input/edit|FAIL|
+|Amenities with no input ||Throw error message|PASS|
+|Amenities with only numerical |68|Able to input/edit|FAIL|
+
+_**UC05: Activities**_
+
+|  |  |  |  |
+|-----------------|-----------------|-----------------|-----------------|
+| **Belongs To** | UC02 | **Use Case Name** | Activities |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
+| **Test Environment** |  | localhost | |
+| **Dependencies** |  | Internet Connection |  |
+|                 |                 | In the flights window |  |
+| **Description** |  |  The user enters ActivityID, ActivityName, Location, Duration, Description, and Price are assumed valid.|  |
+| **Inputs** | **Values** | **Expected Output** | **Results** |
+|ActivityID with alphanumerical set |Saravanan0798|Able to input/edit|FAIL|
+|ActivityID with string set |Saravanan#0798|Able to input/edit|FAIL|
+|ActivityID with no input ||Throw error message|PASS|
+|ActivityID with only numerical |4|Able to input/edit|PASS|
+|ActivityName with only letters |Hike|Able to input/edit|PASS||
+|ActivityName with special character |Hike@|Able to input/edit|PASS|
+|ActivityName with alphanumerical |Hike123|Able to input/edit|PASS|
+|no input ActivityName ||Able to input/edit|FAIL|
+|Location name with only letters |Montreal|Able to input/edit|PASS||
+|Location name with special character |Montreal@|Able to input/edit|FAIL|
+|Location name with alphanumerical |Montreal12313|Able to input/edit|FAIL|
+|no input Location name ||Able to input/edit|FAIL|
+|Duration with only alphanumerical |60 min|Able to input/edit|FAIL|
+|Duration with special character |60 @|Able to input/edit|FAIL|
+|Duration with only numerical |60|Able to input/edit|PASS|
+|no input Duration ||Able to input/edit|FAIL|
+|Description with alphanumerical set |Nice hike at 60 North|Able to input/edit|PASS|
+|Description with string set |Nice hike @ 60 North|Able to input/edit|PASS|
+|Description with no input ||Throw error message|PASS|
+|Description with only numerical |60 North|Able to input/edit|PASS|
+|Price  with alphanumerical set |only0798|Able to input/edit|FAIL|
+|Price  with string set |only#0798|Able to input/edit|FAIL|
+|Price  with no input ||Throw error message|PASS|
+|Price  with only numerical |45|Able to input/edit|PASS|
