@@ -253,7 +253,7 @@ _**UC03: Travel Packages**_
 | **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
 | **Test Environment** |  | localhost | |
 | **Dependencies** |  | Internet Connection |  |
-|                 |                 | In the flights window |  |
+|                 |                 | In the Travel Packages window |  |
 | **Description** |  |  The user enters the Travelpackagename, FlightID, HotelID, ActivitiesID, Source, Destination, No. of Days, Total Price is assumed valid.|  |
 | **Inputs** | **Values** | **Expected Output** | **Results** |
 |Travelpackagename with only letters |Dubai|Able to input/edit|PASS||
@@ -291,7 +291,7 @@ _**UC04: Hotels**_
 | **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
 | **Test Environment** |  | localhost | |
 | **Dependencies** |  | Internet Connection |  |
-|                 |                 | In the flights window |  |
+|                 |                 | In the Hotels window |  |
 | **Description** |  |  The user enters HotelName, Location, Price per night, and Amenities are assumed valid.|  |
 | **Inputs** | **Values** | **Expected Output** | **Results** |
 |HotelName with only letters |Staycation|Able to input/edit|PASS||
@@ -319,7 +319,7 @@ _**UC05: Activities**_
 | **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
 | **Test Environment** |  | localhost | |
 | **Dependencies** |  | Internet Connection |  |
-|                 |                 | In the flights window |  |
+|                 |                 | In the Activities window |  |
 | **Description** |  |  The user enters ActivityID, ActivityName, Location, Duration, Description, and Price are assumed valid.|  |
 | **Inputs** | **Values** | **Expected Output** | **Results** |
 |ActivityID with alphanumerical set |Saravanan0798|Able to input/edit|FAIL|
@@ -355,7 +355,7 @@ _**UC06: Custom Travel Packages**_
 | **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
 | **Test Environment** |  | localhost | |
 | **Dependencies** |  | Internet Connection |  |
-|                 |                 | In the flights window |  |
+|                 |                 | In the Custom Travel Packages window |  |
 | **Description** |  |  The user enters the Travelpackagename, FlightID, HotelID, ActivitiesID, Source, Destination, No. of Days, and Total Price is assumed valid.|  |
 | **Inputs** | **Values** | **Expected Output** | **Results** |
 |Add travel package button clicked ||Able to add input/edit new package|PASS|
@@ -395,11 +395,11 @@ _**UC06: Book/Cancel Travel Packages**_
 | **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
 | **Test Environment** |  | localhost | |
 | **Dependencies** |  | Internet Connection |  |
-|                 |                 | In the flights window |  |
+|                 |                 | In the Booking window |  |
 | **Description** |  |  The user enters/clicks the selected package with the departure date and saving being valid.|  |
 | **Inputs** | **Values** | **Expected Output** | **Results** |
 |View of all travel packages and custom packages ||Able to add view newly added package|PASS|
 |Input a departure date for the travel package ||Able to input date for package|PASS|
 |Select the input departure date for the travel package ||Able to select date for package|PASS|
 |Book button for the selected departure date in the travel package is clicked||Able to save/book for selected package|PASS|
-|Cancel button for the selected departure date in the travel package is clicked||Able to cancel booking for booked package|PASS|
+|Cancel button for the selected departure date in the travel package is clicked||Able to cancel the booking for booked package|PASS|
