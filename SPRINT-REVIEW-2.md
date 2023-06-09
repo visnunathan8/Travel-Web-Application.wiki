@@ -350,7 +350,7 @@ During the review meeting, the status of the tasks based on selected user storie
 ## Demo of Completed Work
 
 At the end of Sprint 2, the demo of the completed work has been presented using video evidence accessible through the link provided below.
-[LINK] xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
+* [LINK OF THE DEMO VIDEO FOR SPRINT 2](https://drive.google.com/file/d/1v1qFhYQQf46x7QQxp0BLt-85uEO2jw84/view?usp=sharing)
 
 Further, the demo of the completed work can be represented using user experience as presented below.
 * **Customer _(EPIC 2)_**: A customer named Hanna Sara is able to sign up to the web application by clicking on the signup button, selecting the account type, and entering her personal details like first name, last name, email, and DOB. She creates a username and password that she uses to log in every time she wants to access her account. On logging in, the application displays a welcome message “HELLO CUSTOMER”.
@@ -713,7 +713,7 @@ The estimated time during the sprint 2 planning meeting versus the actual time t
 **A Gantt chart of the timeline is also presented**
 
 <p align="center">
-  <img src="">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/d14d5ea7-d8a8-4a96-8354-015a4c9a397e">
 </p>
 
 Further, as reported and discussed, on average, the time taken for each of the following activities is as shown below.
