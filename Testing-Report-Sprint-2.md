@@ -125,7 +125,7 @@ necessary. These test cases are meant to cover all possible user actions to ensu
 
 _**UC01: Access Account**_
 
-* Register
+* Customer Registration
 
 |  |  |  |  |
 |-----------------|-----------------|-----------------|-----------------|
@@ -142,8 +142,8 @@ _**UC01: Access Account**_
 |last name with special character |Saravanan@|Able to register|FAIL|
 |first name with number |Hani3|Able to register|FAIL|
 |last name with number |Saravanan3|Able to register|FAIL|
-|no input name  ||Able to register|FAIL|
-|no input name ||Able to register|FAIL|
+|no input first name  ||Able to register|FAIL|
+|no input last name ||Able to register|FAIL|
 |email ID with string input |HaniSaravanan@gmail.com|Able to register|PASS|
 |email ID without input  ||Able to register|FAIL|
 |Password with alphanumerical set |Saravanan0798|Able to register|PASS|
@@ -152,3 +152,48 @@ _**UC01: Access Account**_
 |Username with alphanumerical set |Saravanan0798|Able to register|PASS|
 |Username with string set |Saravanan#0798|Able to register|PASS|
 |Username with no input ||Throw error message|PASS|
+
+
+* Customer Login
+
+|  |  |  |  |
+|-----------------|-----------------|-----------------|-----------------|
+| **Belongs To** | UC01 | **Use Case Name** | Access Account |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
+| **Test Environment** |  | localhost | |
+| **Dependencies** |  | Internet Connection |  |
+|                 |                 | In the Login window |  |
+| **Description** |  |  The user enters a username assuming the password and username are valid and called from registration.|  |
+| **Inputs** | **Values** | **Expected Output** | **Results** |
+|Password with alphanumerical set |Saravanan0798|Able to register|PASS|
+|Password with string set |Saravanan@0798|Able to register|PASS|
+|Password with no input ||Throw error message|PASS|
+|Username with alphanumerical set |Saravanan0798|Able to register|PASS|
+|Username with string set |Saravanan@0798|Able to register|PASS|
+|Username with no input ||Throw error message|PASS|
+
+* Travel Agent Registration
+
+|  |  |  |  |
+|-----------------|-----------------|-----------------|-----------------|
+| **Belongs To** | UC01 | **Use Case Name** | Access Account |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
+| **Test Environment** |  | localhost | |
+| **Dependencies** |  | Internet Connection |  |
+|                 |                 | In the register window |  |
+| **Description** |  |  The user enters a username assuming First name, Last name, email address, and password and username are valid.|  |
+| **Inputs** | **Values** | **Expected Output** | **Results** |
+|Travel agent name with only letters |Hani|Able to register|PASS|
+|Travel agent name with special character |Hani@|Able to register|FAIL|
+|Travel agent name with number |Hani3|Able to register|FAIL|
+|no input Travel agent name  ||Able to register|FAIL|
+|Password with alphanumerical set |Saravanan0798|Able to register|PASS|
+|Password with string set |Saravanan#0798|Able to register|PASS|
+|Password with no input ||Throw error message|PASS|
+|Username with alphanumerical set |Saravanan0798|Able to register|PASS|
+|Username with string set |Saravanan#0798|Able to register|PASS|
+|Username with no input ||Throw error message|PASS|
+|Location with alphanumerical set |Montreal0798|Able to register|FAIL|
+|Location with string set |Montreal#0798|Able to register|FAIL|
+|Location with no input ||Throw error message|PASS|
+|Location with only letters |Montreal|Able to register|PASS|
