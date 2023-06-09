@@ -96,8 +96,26 @@ Customer Dashboard/Create Booking/Customize Booking
 ## Software Architecture 
 
 <p align="center">
-  <img src="">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/55b94f86-0e76-400e-9565-968a61a91185">
 </p>
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/ad8b9350-83d2-45fa-912c-43bb4f6e3c0c">
+</p>
+
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/07bbb5d4-1897-461f-bde5-140291df9ad1">
+</p>
+
+_The deployment view describes how the system's components are deployed across different hardware or software environments._
+
+1. Presentation Layer: The presentation layer components, such as web pages, mobile apps, or desktop interfaces, are deployed on user devices or client-side platforms.
+
+2. Application Layer: The application layer components, including the business logic and functionality, are deployed on a server-side platform. This platform can be hosted on cloud infrastructure or on-premises servers.
+
+3. Domain Layer: The domain layer components, representing the core domain of the system, are implemented as libraries or modules within the application layer. They are deployed on the same server-side platform as the application layer.
+
+4. Data Layer: The data layer components, responsible for data persistence and retrieval, are typically implemented using a database management system (DBMS). The DBMS can be hosted on a separate server or as part of the server-side platform.
+
 
 ## Class Diagram
 
