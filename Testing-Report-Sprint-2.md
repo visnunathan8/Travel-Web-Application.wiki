@@ -221,12 +221,12 @@ _**UC02: Flights**_
 
 |  |  |  |  |
 |-----------------|-----------------|-----------------|-----------------|
-| **Belongs To** | UC01 | **Use Case Name** | Flights |
+| **Belongs To** | UC02 | **Use Case Name** | Flights |
 | **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
 | **Test Environment** |  | localhost | |
 | **Dependencies** |  | Internet Connection |  |
 |                 |                 | In the flights window |  |
-| **Description** |  |  The user enters Airline , Flight no., Ticket price, No. of seats are valid.|  |
+| **Description** |  |  The user enters Airline , Flight no., Ticket price, No. of seats are assumed valid.|  |
 | **Inputs** | **Values** | **Expected Output** | **Results** |
 |Airline name with only letters |Air Canada|Able to input/edit|PASS||
 |Airline name with special character |Air Canada@|Able to input/edit|FAIL|
@@ -245,3 +245,40 @@ _**UC02: Flights**_
 |No. of seats with no input ||Throw error message|PASS|
 |No. of seats with only numerical |68|Able to input/edit|PASS|
 
+_**UC03: Travel Packages**_
+
+|  |  |  |  |
+|-----------------|-----------------|-----------------|-----------------|
+| **Belongs To** | UC03 | **Use Case Name** | Travel Packages |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
+| **Test Environment** |  | localhost | |
+| **Dependencies** |  | Internet Connection |  |
+|                 |                 | In the flights window |  |
+| **Description** |  |  The user enters the Travelpackagename, FlightID, HotelID, ActivitiesID, Source, Destination, No. of Days, Total Price is assumed valid.|  |
+| **Inputs** | **Values** | **Expected Output** | **Results** |
+|Travelpackagename with only letters |Dubai|Able to input/edit|PASS||
+|Travelpackagename with special character |Dubai@|Able to input/edit|FAIL|
+|Travelpackagename with alphanumerical |Dubai12313|Able to input/edit|FAIL|
+|no input Travelpackagename ||Able to input/edit|FAIL|
+|FlightID without input  ||Throw error message|PASS|
+|FlightID with only number drop-down |3|Able to edit|PASS|
+|HotelID without input  ||Throw error message|PASS|
+|HotelID with only number drop-down |3|Able to edit|PASS|
+|ActivitiesID without input  ||Throw error message|PASS|
+|ActivitiesID with only number drop-down |3|Able to edit|PASS|
+|Source name with only letters |Montreal|Able to input/edit|PASS||
+|Source name with special character |Montreal@|Able to input/edit|FAIL|
+|Source name with alphanumerical |Montreal12313|Able to input/edit|FAIL|
+|no input Source name ||Able to input/edit|FAIL|
+|Destination name with only letters |Dubai|Able to input/edit|PASS||
+|Destination name with special character |Dubai@|Able to input/edit|FAIL|
+|Destination name with alphanumerical |Dubai12313|Able to input/edit|FAIL|
+|no input Destination name ||Able to input/edit|FAIL|
+|Total Price with alphanumerical set |Saravanan0798|Able to input/edit|FAIL|
+|Total Price with string set |Saravanan#0798|Able to input/edit|FAIL|
+|Total Price with no input ||Throw error message|PASS|
+|Total Price with only numerical |7982|Able to input/edit|PASS|
+|No. of Days with alphanumerical set |Saravanan0798|Able to input/edit|FAIL|
+|No. of Days with string set |Saravanan#0798|Able to input/edit|FAIL|
+|No. of Days with no input ||Throw error message|PASS|
+|No. of Days with only numerical |68|Able to input/edit|PASS|
