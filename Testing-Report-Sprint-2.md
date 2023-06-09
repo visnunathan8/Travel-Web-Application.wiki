@@ -387,7 +387,7 @@ _**UC06: Custom Travel Packages**_
 |No. of Days with only numerical |68|Able to input/edit|PASS|
 |Save edit action button clicked ||Able to save new package|PASS||
 
-_**UC06: Book Travel Packages**_
+_**UC06: Book/Cancel Travel Packages**_
 
 |  |  |  |  |
 |-----------------|-----------------|-----------------|-----------------|
@@ -402,3 +402,4 @@ _**UC06: Book Travel Packages**_
 |Input a departure date for the travel package ||Able to input date for package|PASS|
 |Select the input departure date for the travel package ||Able to select date for package|PASS|
 |Book button for the selected departure date in the travel package is clicked||Able to save/book for selected package|PASS|
+|Cancel button for the selected departure date in the travel package is clicked||Able to cancel booking for booked package|PASS|
