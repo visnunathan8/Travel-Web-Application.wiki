@@ -19,7 +19,7 @@ The classes and the test cases have binary **pass/fail** criteria. For example, 
 Inspection Items | Description | Status
 -- | -- | --
 Class Name | Admin |  --
-Inspection Item | Checked by:xxxxxxxx |  Approved
+Inspection Item | Checked by: Visnu |  Approved
 Variables and methods following naming convention |Follows naming convention standards(camelCase) |  Yes
 Code duplication in functions | No duplicate functionality |  Yes
 Results | Expected outcome or behavior when the test case is executed |  PASS
@@ -34,7 +34,7 @@ Results | Expected outcome or behavior when the test case is executed |  PASS
 Inspection Items | Description | Status
 -- | -- | --
 Class Name | TravelAgent  |  --
-Inspection Item | Checked by:xxxxxxxx |  Approved
+Inspection Item | Checked by: Pradheep |  Approved
 Variables and methods following naming convention |Follows naming convention standards(camelCase) |  Yes
 Code duplication in functions | No duplicate functionality |  Yes
 Results | Expected outcome or behavior when the test case is executed |  PASS
@@ -49,7 +49,7 @@ Results | Expected outcome or behavior when the test case is executed |  PASS
 Inspection Items | Description | Status
 -- | -- | --
 Class Name | Customer | --  
-Inspection Item | Checked by:xxxxxxxx |  Approved
+Inspection Item | Checked by:Sunitha |  Approved
 Variables and methods following naming convention |Follows naming convention standards(camelCase) |  Yes
 Code duplication in functions | No duplicate functionality |  Yes
 Results | Expected outcome or behavior when the test case is executed |  PASS
@@ -64,7 +64,7 @@ Results | Expected outcome or behavior when the test case is executed |  PASS
 Inspection Items | Description | Status
 -- | -- | --
 Class Name | TravelPackages |  --
-Inspection Item | Checked by:xxxxxxxx |  Approved
+Inspection Item | Checked by:Basu |  Approved
 Variables and methods following naming convention |Follows naming convention standards(camelCase) |  Yes
 Code duplication in functions | No duplicate functionality |  Yes
 Results | Expected outcome or behavior when the test case is executed |  PASS
@@ -78,7 +78,7 @@ Results | Expected outcome or behavior when the test case is executed |  PASS
 Inspection Items | Description | Status
 -- | -- | --
 Class Name | Flights |  --
-Inspection Item | Checked by:xxxxxxxx |  Approved
+Inspection Item | Checked by:Hani |  Approved
 Variables and methods following naming convention |Follows naming convention standards(camelCase) |  Yes
 Code duplication in functions | No duplicate functionality |  Yes
 Results | Expected outcome or behavior when the test case is executed |  PASS
@@ -93,7 +93,7 @@ Results | Expected outcome or behavior when the test case is executed |  PASS
 Inspection Items | Description | Status
 -- | -- | --
 Class Name | Activities  |  --
-Inspection Item | Checked by:xxxxxxxx | Approved 
+Inspection Item | Checked by:Visnu | Approved 
 Variables and methods following naming convention |Follows naming convention standards(camelCase) |  Yes
 Code duplication in functions | No duplicate functionality |  Yes
 Results | Expected outcome or behavior when the test case is executed |  PASS
@@ -108,7 +108,7 @@ Results | Expected outcome or behavior when the test case is executed |  PASS
 Inspection Items | Description | Status
 -- | -- | --
 Class Name | Hotels |  --
-Inspection Item | Checked by:xxxxxxxx |  Approved
+Inspection Item | Checked by:Pradheep|  Approved
 Variables and methods following naming convention |Follows naming convention standards(camelCase) |  Yes
 Code duplication in functions | No duplicate functionality |  Yes
 Results | Expected outcome or behavior when the test case is executed |  PASS
