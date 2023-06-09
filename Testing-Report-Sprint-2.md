@@ -197,3 +197,24 @@ _**UC01: Access Account**_
 |Location with string set |Montreal#0798|Able to register|FAIL|
 |Location with no input ||Throw error message|PASS|
 |Location with only letters |Montreal|Able to register|PASS|
+
+
+* Travel Agent Login
+
+|  |  |  |  |
+|-----------------|-----------------|-----------------|-----------------|
+| **Belongs To** | UC01 | **Use Case Name** | Access Account |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
+| **Test Environment** |  | localhost | |
+| **Dependencies** |  | Internet Connection |  |
+|                 |                 | In the Login window |  |
+| **Description** |  |  The user enters a username assuming the password and username are valid and called from registration.|  |
+| **Inputs** | **Values** | **Expected Output** | **Results** |
+|Password with alphanumerical set |Saravanan0798|Able to register|PASS|
+|Password with string set |Saravanan@0798|Able to register|PASS|
+|Password with no input ||Throw error message|PASS|
+|Username with alphanumerical set |Saravanan0798|Able to register|PASS|
+|Username with string set |Saravanan@0798|Able to register|PASS|
+|Username with no input ||Throw error message|PASS|
+
+
