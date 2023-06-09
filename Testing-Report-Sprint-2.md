@@ -130,7 +130,7 @@ _**UC01: Access Account**_
 |  |  |  |  |
 |-----------------|-----------------|-----------------|-----------------|
 | **Belongs To** | UC01 | **Use Case Name** | Access Account |
-| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Pradheep |
 | **Test Environment** |  | localhost | |
 | **Dependencies** |  | Internet Connection |  |
 |                 |                 | In the register window |  |
@@ -159,7 +159,7 @@ _**UC01: Access Account**_
 |  |  |  |  |
 |-----------------|-----------------|-----------------|-----------------|
 | **Belongs To** | UC01 | **Use Case Name** | Access Account |
-| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Pradheep |
 | **Test Environment** |  | localhost | |
 | **Dependencies** |  | Internet Connection |  |
 |                 |                 | In the Login window |  |
@@ -177,7 +177,7 @@ _**UC01: Access Account**_
 |  |  |  |  |
 |-----------------|-----------------|-----------------|-----------------|
 | **Belongs To** | UC01 | **Use Case Name** | Access Account |
-| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Pradheep |
 | **Test Environment** |  | localhost | |
 | **Dependencies** |  | Internet Connection |  |
 |                 |                 | In the register window |  |
@@ -204,7 +204,7 @@ _**UC01: Access Account**_
 |  |  |  |  |
 |-----------------|-----------------|-----------------|-----------------|
 | **Belongs To** | UC01 | **Use Case Name** | Access Account |
-| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Pradheep |
 | **Test Environment** |  | localhost | |
 | **Dependencies** |  | Internet Connection |  |
 |                 |                 | In the Login window |  |
@@ -217,4 +217,31 @@ _**UC01: Access Account**_
 |Username with string set |Saravanan@0798|Able to register|PASS|
 |Username with no input ||Throw error message|PASS|
 
+_**UC02: Flights**_
+
+|  |  |  |  |
+|-----------------|-----------------|-----------------|-----------------|
+| **Belongs To** | UC01 | **Use Case Name** | Flights |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
+| **Test Environment** |  | localhost | |
+| **Dependencies** |  | Internet Connection |  |
+|                 |                 | In the flights window |  |
+| **Description** |  |  The user enters Airline , Flight no., Ticket price, No. of seats are valid.|  |
+| **Inputs** | **Values** | **Expected Output** | **Results** |
+|Airline name with only letters |Air Canada|Able to input/edit|PASS||
+|Airline name with special character |Air Canada@|Able to input/edit|FAIL|
+|Airline name with alphanumerical |AirCanada12313|Able to input/edit|FAIL|
+|no input Airline name ||Able to input/edit|FAIL|
+|Flight no. with string input |43s456dvg|Able to input/edit|FAIL|
+|Flight no without input  ||Able to input/edit|FAIL|
+|Flight no with only letters |AirCanadaqaqw|Able to input/edit|FAIL|
+|Flight no with only number |67890|Able to input/edit|PASS|
+|Ticket price with alphanumerical set |Saravanan0798|Able to input/edit|FAIL|
+|Ticket price with string set |Saravanan#0798|Able to input/edit|FAIL|
+|Ticket price with no input ||Throw error message|PASS|
+|Ticket price with only numerical |7982|Able to input/edit|PASS|
+|No. of seats with alphanumerical set |Saravanan0798|Able to input/edit|FAIL|
+|No. of seats with string set |Saravanan#0798|Able to input/edit|FAIL|
+|No. of seats with no input ||Throw error message|PASS|
+|No. of seats with only numerical |68|Able to input/edit|PASS|
 
