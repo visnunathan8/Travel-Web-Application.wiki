@@ -346,3 +346,43 @@ _**UC05: Activities**_
 |Price  with string set |only#0798|Able to input/edit|FAIL|
 |Price  with no input ||Throw error message|PASS|
 |Price  with only numerical |45|Able to input/edit|PASS|
+
+_**UC06: Custom Travel Packages**_
+
+|  |  |  |  |
+|-----------------|-----------------|-----------------|-----------------|
+| **Belongs To** | UC06 | **Use Case Name** | Travel Packages |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
+| **Test Environment** |  | localhost | |
+| **Dependencies** |  | Internet Connection |  |
+|                 |                 | In the flights window |  |
+| **Description** |  |  The user enters the Travelpackagename, FlightID, HotelID, ActivitiesID, Source, Destination, No. of Days, and Total Price is assumed valid.|  |
+| **Inputs** | **Values** | **Expected Output** | **Results** |
+|Add travel package button clicked ||Able to add input/edit new package|PASS||
+|Travelpackagename with only letters |Dubai|Able to input/edit|PASS||
+|Travelpackagename with special character |Dubai@|Able to input/edit|FAIL|
+|Travelpackagename with alphanumerical |Dubai12313|Able to input/edit|FAIL|
+|no input Travelpackagename ||Able to input/edit|FAIL|
+|FlightID without input  ||Throw error message|PASS|
+|FlightID with only number drop-down |3|Able to edit|PASS|
+|HotelID without input  ||Throw error message|PASS|
+|HotelID with only number drop-down |3|Able to edit|PASS|
+|ActivitiesID without input  ||Throw error message|PASS|
+|ActivitiesID with only number drop-down |3|Able to edit|PASS|
+|Source name with only letters |Montreal|Able to input/edit|PASS||
+|Source name with special character |Montreal@|Able to input/edit|FAIL|
+|Source name with alphanumerical |Montreal12313|Able to input/edit|FAIL|
+|no input Source name ||Able to input/edit|FAIL|
+|Destination name with only letters |Dubai|Able to input/edit|PASS||
+|Destination name with special character |Dubai@|Able to input/edit|FAIL|
+|Destination name with alphanumerical |Dubai12313|Able to input/edit|FAIL|
+|no input Destination name ||Able to input/edit|FAIL|
+|Total Price with alphanumerical set |Saravanan0798|Able to input/edit|FAIL|
+|Total Price with string set |Saravanan#0798|Able to input/edit|FAIL|
+|Total Price with no input ||Throw error message|PASS|
+|Total Price with only numerical |7982|Able to input/edit|PASS|
+|No. of Days with alphanumerical set |Saravanan0798|Able to input/edit|FAIL|
+|No. of Days with string set |Saravanan#0798|Able to input/edit|FAIL|
+|No. of Days with no input ||Throw error message|PASS|
+|No. of Days with only numerical |68|Able to input/edit|PASS|
+|Save edit action button clicked ||Able to save new package|PASS||
