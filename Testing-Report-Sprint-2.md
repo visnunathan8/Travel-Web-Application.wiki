@@ -123,14 +123,32 @@ Results | Expected outcome or behavior when the test case is executed |  PASS
 Test plans were developed for each of the use cases implemented during this sprint. Each use case was subdivided into as many test cases as 
 necessary. These test cases are meant to cover all possible user actions to ensure the system is robust and reacts as the user expects.
 
+_**UC01: Access Account**_
+
+* Register
 
 |  |  |  |  |
 |-----------------|-----------------|-----------------|-----------------|
-| **Belongs To** | xxxxxx | **Use Case Name** | xxxxxxxx |
-| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Pradheep |
+| **Belongs To** | UC01 | **Use Case Name** | Access Account |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
 | **Test Environment** |  | localhost | |
 | **Dependencies** |  | Internet Connection |  |
 |                 |                 | In the register window |  |
-| **Description** |  | User enters xxxxxxxxx |  |
+| **Description** |  |  The user enters a username assuming First name, Last name, email address, and password and username are valid.|  |
 | **Inputs** | **Values** | **Expected Output** | **Results** |
-|-----------------|-----------------|-----------------|-----------------|
+|first name with only letters |Hani|Able to register|PASS|
+|last name with only letters |Saravanan|Able to register|PASS|
+|first name with special character |Hani@|Able to register|FAIL|
+|last name with special character |Saravanan@|Able to register|FAIL|
+|first name with number |Hani3|Able to register|FAIL|
+|last name with number |Saravanan3|Able to register|FAIL|
+|no input name  ||Able to register|FAIL|
+|no input name ||Able to register|FAIL|
+|email ID with string input |HaniSaravanan@gmail.com|Able to register|PASS|
+|email ID without input  ||Able to register|FAIL|
+|Password with alphanumerical set |Saravanan0798|Able to register|PASS|
+|Password with string set |Saravanan#0798|Able to register|PASS|
+|Password with no input ||Throw error message|PASS|
+|Username with alphanumerical set |Saravanan0798|Able to register|PASS|
+|Username with string set |Saravanan#0798|Able to register|PASS|
+|Username with no input ||Throw error message|PASS|
