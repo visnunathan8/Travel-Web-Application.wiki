@@ -358,7 +358,7 @@ _**UC06: Custom Travel Packages**_
 |                 |                 | In the flights window |  |
 | **Description** |  |  The user enters the Travelpackagename, FlightID, HotelID, ActivitiesID, Source, Destination, No. of Days, and Total Price is assumed valid.|  |
 | **Inputs** | **Values** | **Expected Output** | **Results** |
-|Add travel package button clicked ||Able to add input/edit new package|PASS||
+|Add travel package button clicked ||Able to add input/edit new package|PASS|
 |Travelpackagename with only letters |Dubai|Able to input/edit|PASS||
 |Travelpackagename with special character |Dubai@|Able to input/edit|FAIL|
 |Travelpackagename with alphanumerical |Dubai12313|Able to input/edit|FAIL|
@@ -386,3 +386,19 @@ _**UC06: Custom Travel Packages**_
 |No. of Days with no input ||Throw error message|PASS|
 |No. of Days with only numerical |68|Able to input/edit|PASS|
 |Save edit action button clicked ||Able to save new package|PASS||
+
+_**UC06: Book Travel Packages**_
+
+|  |  |  |  |
+|-----------------|-----------------|-----------------|-----------------|
+| **Belongs To** | UC06 | **Use Case Name** | Travel Packages |
+| **Developer(s)** | Visnu, Hani, Sunitha, Basu, Pradheep | **Tester(s) Name** | Visnu |
+| **Test Environment** |  | localhost | |
+| **Dependencies** |  | Internet Connection |  |
+|                 |                 | In the flights window |  |
+| **Description** |  |  The user enters/clicks the selected package with the departure date and saving being valid.|  |
+| **Inputs** | **Values** | **Expected Output** | **Results** |
+|View of all travel packages and custom packages ||Able to add view newly added package|PASS|
+|Input a departure date for the travel package ||Able to input date for package|PASS|
+|Select the input departure date for the travel package ||Able to select date for package|PASS|
+|Book button for the selected departure date in the travel package is clicked||Able to save/book for selected package|PASS|
