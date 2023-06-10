@@ -4,7 +4,7 @@
 
 # Sprint 2 Retrospective 
 
-### Duration: 4th June 2023 to 7th June 2023
+### Duration: 30th May 2023 to 7th June 2023
 
 ***
 ### Summary
