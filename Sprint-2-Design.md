@@ -99,15 +99,31 @@ Customer Dashboard/Create Booking/Customize Booking
 
 ## Software Architecture 
 
+Functional View
+
 <p align="center">
-  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/55b94f86-0e76-400e-9565-968a61a91185">
-</p>
-<p align="center">
-  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/ad8b9350-83d2-45fa-912c-43bb4f6e3c0c">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133378359/2baa9a3d-91ce-441d-8114-aa2b930c09e9">
+
 </p>
 
 <p align="center">
-  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/07bbb5d4-1897-461f-bde5-140291df9ad1">
+<img width="665" alt="Screenshot 2023-06-10 at 12 56 15 AM" src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133378359/63301c8a-329e-4dce-b468-97ad42c46597">
+</p>
+
+<p align="center">
+<img width="665" alt="Screenshot 2023-06-10 at 12 56 41 AM" src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133378359/2996a85e-593e-4509-8dd8-6bfece24657e">
+</p>
+
+<p align="center">
+<img width="665" alt="Screenshot 2023-06-10 at 1 01 58 AM" src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133378359/24c94902-6693-4cef-9cae-e963ddcaf668">
+</p>
+
+<p align="center">
+<img width="665" alt="Screenshot 2023-06-10 at 12 57 18 AM" src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133378359/310e5d35-dfff-4d6a-92ee-70c90bd494d8">
+</p>
+
+<p align="center">
+<img width="665" alt="Screenshot 2023-06-10 at 1 02 10 AM" src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133378359/585151ce-bd6c-4059-b7a1-825896390ef3">
 </p>
 
 _The deployment view describes how the system's components are deployed across different hardware or software environments._
@@ -120,6 +136,9 @@ _The deployment view describes how the system's components are deployed across d
 
 4. Data Layer: The data layer components, responsible for data persistence and retrieval, are typically implemented using a database management system (DBMS). The DBMS can be hosted on a separate server or as part of the server-side platform.
 
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133378359/673989da-9b10-427a-80e1-8bdb6d94c59e">
+</p>
 
 ## Class Diagram
 
