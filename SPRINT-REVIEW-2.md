@@ -353,9 +353,9 @@ At the end of Sprint 2, the demo of the completed work has been presented using 
 * [LINK OF THE DEMO VIDEO FOR SPRINT 2](https://drive.google.com/file/d/1v1qFhYQQf46x7QQxp0BLt-85uEO2jw84/view?usp=sharing)
 
 Further, the demo of the completed work can be represented using user experience as presented below.
-* **Customer _(EPIC 2)_**: A customer named Hanna Sara is able to sign up to the web application by clicking on the signup button, selecting the account type, and entering her personal details like first name, last name, email, and DOB. She creates a username and password that she uses to log in every time she wants to access her account. On logging in, the application displays a welcome message “HELLO CUSTOMER”.
+* **Travel Agent _(EPIC 2)_**: A travel agent is able to login to the web application by entering his username and password. He is able to add, modify and delete flights, hotels and activities and add those to create and modify a travel package. He is able to delete a travel package as well.
 
-* **Travel Agent _(EPIC 4)_**: A travel agent named Visnu is able to sign up for the web application by clicking on the signup button, selecting the account type, and entering his details like name and location. He creates a username and password that he uses to log in every time he wants to access his account. On logging in, a welcome message is displayed “HELLO AGENT”. 
+* **Customer _(EPIC 4)_**: A customer is able to login to the web application by entering his username and password. He is able to make a booking for an existing travel package after adding the departure date. He is also able to create a custom travel package and make a booking for the same after adding the departure date. He is able to delete his booking as well. 
 
 
 ***
