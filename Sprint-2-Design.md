@@ -19,23 +19,26 @@
 **1. Create Customer Account Basic Flow:**
 * The user accesses the account registration section.
 * The system presents a registration form requesting necessary information such as first name, last name, email, date of birth, username, and password.
-* The user provides the required information and submits the form. The system validates the information and creates a customer account.
+* The user provides the required information and submits the form. 
+* The system validates the information and creates a customer account.
  
 _**Alternative Flow: Existing Email Address**_
  
-* In Step 3 of the basic flow, if the provided username address is already associated with an existing account
-* The system displays an error message indicating the email address is already in use. The user is prompted to log in.
+In Step 3 of the basic flow, if the provided username address is already associated with an existing account
+* The system displays an error message indicating the email address is already in use. 
+* The user is prompted to log in.
  
 **2. Log In to Customer Account Basic Flow:**
 * The user accesses the login page.
 * The system presents a login form requesting the customer’s username and password.
-* The customer enters the login credentials and submits the form.
+* The user enters the login credentials and submits the form.
 * The system verifies the credentials and grants access to the customer’s account dashboard.
  
 _**Alternative Flow: Incorrect Credentials**_
  
-* In Step 3 of the basic flow, if the provided login credentials are incorrect:
-* The system displays an error message indicating incorrect credentials. The user is prompted to re-enter the login credentials.
+In Step 3 of the basic flow, if the provided login credentials are incorrect:
+* The system displays an error message indicating incorrect credentials. 
+* The user is prompted to re-enter the login credentials.
  
 **3. List of Travel Package Basic Flow:**
 * The customer opens the Concordia Travel Web Application.
@@ -43,8 +46,9 @@ _**Alternative Flow: Incorrect Credentials**_
  
 _**Alternative Flow: Customize Travel Package**_
  
-* The travel package does not contain the desired hotel or flight the customer wants.
+If the travel package does not contain the desired hotel or flight the customer wants
 * The system allows the customer to create their own custom travel package.
+* The user creates a custom travel package.
  
 **4. Create Custom Travel Package Basic Flow:**
  
@@ -57,9 +61,9 @@ _**Alternative Flow: Customize Travel Package**_
  
 _**Alternative Flow: Edit Booking Departure Date**_
  
-* After the customer has created a custom travel package and reached the confirmation stage.
-* The customer decides to change the departure date.
+After the customer has created a custom travel package and reached the confirmation stage, if the customer decides to change the departure date
 * The system allows the customer to select a new departure date.
+* The user selects a new departure date and clicks on "Book".
 * The system updates the booking record.
  
 ## Wireframes for main use cases
