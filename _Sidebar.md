@@ -38,4 +38,4 @@
 
 **SPRINT 3**
 
-* [PLANNING]()
+* [PLANNING](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/Sprint-3-Planning)
