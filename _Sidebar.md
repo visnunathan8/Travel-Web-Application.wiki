@@ -36,7 +36,7 @@
 
 * [SPRINT RETROSPECTIVE](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/Sprint-2-Retrospective)
 
-* [TESTING REPORT] (https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/Testing-Report-Sprint-2)
+* [TESTING REPORT](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/Testing-Report-Sprint-2)
 
 **SPRINT 3**
 
