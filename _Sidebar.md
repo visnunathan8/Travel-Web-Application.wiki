@@ -43,3 +43,5 @@
 * [PLANNING](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/Sprint-3-Planning)
 
 * [SCRUM 1](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/SPRINT-3---Scrum-Meeting-1)
+
+* [SCRUM 2](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/Sprint-3---SCRUM-MEETING-2)
