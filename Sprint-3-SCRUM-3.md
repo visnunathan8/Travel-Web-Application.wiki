@@ -20,7 +20,7 @@
 
 * **Hani:** Completed working on user story 1 - Implemented frontend validation logic to validate input fields in registration and account update forms. Completed task of user story 2 - Designed a redirection mechanism to redirect customers to the login page after successful registration. Working on user story 6 - Designing an admin interface to create new travel agent accounts.<br>_**Time spent:**_ 4 hours <br>_**Status completion of latest task:**_ 90%
 
-* **Pradheep:** ...<br>_**Time spent:**_ ... <br>_**Status completion of latest task:**_ ...
+* **Pradheep:** Completed working on user story 8 - Designed a report generation mechanism in the admin interface. Working on user story 12 - Updating the booking status and providing confirmation to the customer upon successful payment.<br>_**Time spent:**_ 3 hours <br>_**Status completion of latest task:**_ 20%
 
 * **Sunitha:** Completed working on user story 8 and 9 - Defined the requirements and structure of the report and implemented backend logic to calculate and retrieve the required data for the reports. Working on user story 10 - Implementing backend logic to generate and send notifications based on relevant events.<br>_**Time spent:**_ 4 hours<br> _**Status completion of latest task:**_ 90%
 
