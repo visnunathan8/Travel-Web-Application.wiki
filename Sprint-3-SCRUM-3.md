@@ -13,12 +13,12 @@
 
 ### Action Items:
 
-* **Visnunathan:** ...<br>
-  _**Time spent:**_ ... <br> _**Status completion of latest task:**_ ...
+* **Visnunathan:** Completed working on user story 1 - Implemented backend validation logic to ensure data integrity and consistency. Completed working on user story 4 - Designed a UI component to display and allow editing of profile details. Working on user story 7 - Implementing backend logic to update and save changes to agent account details.<br>
+  _**Time spent:**_ 6 hours <br> _**Status completion of latest task:**_ 10%
 
-* **Basu:** ... <br> _**Time spent:**_ ... <br> _**Status completion of latest task:**_ ...   
+* **Basu:** Completed working on user story 4 and 5 - Designed a UI component to display and allow modification of the departure date and display the calculated cost to the customer.. Started working on user story 7 - Designing an admin interface to view and modify agent account details. <br> _**Time spent:**_ 5 hours <br> _**Status completion of latest task:**_ 10% 
 
-* **Hani:** ...<br>_**Time spent:**_ ... <br>_**Status completion of latest task:**_ ...
+* **Hani:** Completed working on user story 1 - Implemented frontend validation logic to validate input fields in registration and account update forms. Completed task of user story 2 - Designed a redirection mechanism to redirect customers to the login page after successful registration. Working on user story 6 - Designing an admin interface to create new travel agent accounts.<br>_**Time spent:**_ 4 hours <br>_**Status completion of latest task:**_ 90%
 
 * **Pradheep:** ...<br>_**Time spent:**_ ... <br>_**Status completion of latest task:**_ ...
 
