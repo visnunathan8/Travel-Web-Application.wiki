@@ -6,7 +6,7 @@
 ### Functional View
 
 <p align="center">
-  <img src="">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/6afbfc5c-b60a-49b1-8c99-7462b9c68b87">
 </p>
 
 <p align="center">
@@ -28,13 +28,13 @@
 Further, the code structure was designed in sync with the functional diagram evident from the snapshot shown below.
 
 <p align="center">
-  <img src="">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/14e5f6fe-5183-4648-a0e3-ecfa34d52144">
 </p>
 
 ### Deployment View
 
 <p align="center">
-  <img src="">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/bfaf48aa-7f9c-437c-9ed3-3a89fcc596ed">
 </p>
 
 **1. Presentation Layer:** The presentation layer components, such as web pages, mobile apps, or desktop interfaces, are deployed on user devices or client-side platforms.
@@ -72,5 +72,8 @@ The deployment view considers the distribution and hosting of different componen
   <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/3cb8675b-3454-43c4-a8d4-e667656144de">
 </p>
 
+![Deployment view]()
+![Functional View]()
+![list packages]()
 
 
