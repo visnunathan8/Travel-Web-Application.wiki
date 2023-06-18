@@ -1,4 +1,55 @@
-# Sprint 2 Design Diagrams
+# Sprint 3 Design Diagrams
+
+
+## Software Architecture 
+
+### Functional View
+
+<p align="center">
+  <img src="">
+</p>
+
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/bfd46038-6312-4aa3-800f-85a3ad0b967a">
+</p>
+
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/646da1e5-7bb5-4d44-83d8-ede2266f0bc9">
+</p>
+
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/13e1a9c5-05cb-47af-bbf7-745b53c5d0b7">
+</p>
+
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/4bf5188c-3f42-4876-940c-2e871380e30e">
+</p>
+
+Further, the code structure was designed in sync with the functional diagram evident from the snapshot shown below.
+
+<p align="center">
+  <img src="">
+</p>
+
+### Deployment View
+
+<p align="center">
+  <img src="">
+</p>
+
+**1. Presentation Layer:** The presentation layer components, such as web pages, mobile apps, or desktop interfaces, are deployed on user devices or client-side platforms.
+
+**2. Application Layer:** The application layer components, including the business logic and functionality, are deployed on a server-side platform. This platform can be hosted on cloud infrastructure or on-premises servers.
+
+**3. Domain Layer:** The domain layer components, representing the core domain of the system, are implemented as libraries or modules within the application layer. They are deployed on the same server-side platform as the application layer.
+
+**4. Data Layer:** The data layer components, responsible for data persistence and retrieval, typically use a database management system (DBMS). The DBMS can be hosted on a separate server or as part of the server-side platform.
+
+**5. Payment Processing Service:** The payment processing component integrates with a payment processing API, such as STRIPE. This API may be hosted externally or on a separate server dedicated to handling payment transactions.
+
+**6. External Services:** The system may integrate with external services, such as email notification services or reporting services, to handle notifications and generate reports. These services may be hosted externally or on separate servers.
+
+The deployment view considers the distribution and hosting of different components in the system, which can be deployed across multiple servers or cloud services based on scalability, performance, and availability requirements. Additionally, security considerations, load balancing, and fault tolerance measures may also need to be implemented based on the system's needs and constraints.
 
 
 ## Sequence diagrams
@@ -6,19 +57,20 @@
 ### Admin sequence diagram
 
 <p align="center">
-  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/26ce328c-69fa-4272-b84d-1e01d5ae0901">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/ec92282c-7be1-4d77-a473-851445e42132">
 </p>
 
 ### Travel agent sequence diagram
 
 <p align="center">
-  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/6b019284-5843-4279-a7a8-2cfed239e529">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/3a06829b-4ec6-4321-b08b-087888426994">
 </p>
 
 ### Customer Sequence Diagram 
 
 <p align="center">
-  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/9ef7d107-dc53-4458-bcb4-6e476bb45cfa">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/3cb8675b-3454-43c4-a8d4-e667656144de">
 </p>
+
 
 
