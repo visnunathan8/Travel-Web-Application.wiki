@@ -72,8 +72,5 @@ The deployment view considers the distribution and hosting of different componen
   <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/3cb8675b-3454-43c4-a8d4-e667656144de">
 </p>
 
-![Deployment view]()
-![Functional View]()
-![list packages]()
 
 
