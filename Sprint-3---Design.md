@@ -1,6 +1,20 @@
 # Sprint 3 Design Diagrams
 
 
+## System context diagram
+
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/9a2086b3-f9d7-4c53-814e-341e54141284">
+</p>
+
+
+## Use case diagram
+
+<p align="center">
+  <img src="">
+</p>
+
+
 ## Software Architecture 
 
 ### Functional View
@@ -57,19 +71,25 @@ The deployment view considers the distribution and hosting of different componen
 ### Admin sequence diagram
 
 <p align="center">
-  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/ec92282c-7be1-4d77-a473-851445e42132">
+  <img src="">
 </p>
 
 ### Travel agent sequence diagram
 
 <p align="center">
-  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/3a06829b-4ec6-4321-b08b-087888426994">
+  <img src="">
 </p>
 
 ### Customer Sequence Diagram 
 
 <p align="center">
-  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/3cb8675b-3454-43c4-a8d4-e667656144de">
+  <img src="">
+</p>
+
+## Class Diagram
+
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/524d6498-4d7f-419e-bf8a-03ef64f817f3">
 </p>
 
 
