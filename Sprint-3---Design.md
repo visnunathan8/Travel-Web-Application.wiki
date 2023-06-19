@@ -71,19 +71,19 @@ The deployment view considers the distribution and hosting of different componen
 ### Admin sequence diagram
 
 <p align="center">
-  <img src="">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/b0cfc723-64c5-47d3-b5e5-cb0c16c1822b">
 </p>
 
 ### Travel agent sequence diagram
 
 <p align="center">
-  <img src="">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/90ba2654-0351-4c33-8450-dd182eec4efc">
 </p>
 
 ### Customer Sequence Diagram 
 
 <p align="center">
-  <img src="">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/33e10f52-6157-4f1a-8c5d-232450a7c313">
 </p>
 
 ## Class Diagram
@@ -91,6 +91,4 @@ The deployment view considers the distribution and hosting of different componen
 <p align="center">
   <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/524d6498-4d7f-419e-bf8a-03ef64f817f3">
 </p>
-
-
 
