@@ -124,7 +124,7 @@ During the review meeting, the status of the tasks based on selected user storie
       <td style="text-align: center;"></td>
       <td style="text-align: center;"></td>
       <td style="text-align: center;">Implement backend logic to update the customer's profile details in the database.</td>
-      <td style="text-align: center;">In Progress</td>
+      <td style="text-align: center;">Completed</td>
     </tr>
 <tr>
       <td style="text-align: center;">5</td>
