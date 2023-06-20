@@ -34,8 +34,8 @@ Sprint Three focused on building upon the foundations established in Sprint One,
 
 
 **2. Automated Testing:** 
-* Although we performed extensive manual testing during this sprint, we should invest more effort in potentially establishing an automated testing framework. 
-* Automated tests will streamline the testing process, increase efficiency, and allow us to catch issues early in the development cycle.
+* Although we performed extensive manual testing and a model flow using automation testing during this sprint, we should invest more effort in potentially establishing an automated testing framework. 
+* Extensive automated tests will streamline the testing process, increase efficiency, and allow us to catch issues early in the development cycle.
 
 **3. Continuous Improvement in Agile Execution:** 
 * While we successfully implemented the agile methodology, there were opportunities to enhance our execution further.
