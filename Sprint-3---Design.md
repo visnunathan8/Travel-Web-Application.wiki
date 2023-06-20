@@ -37,7 +37,8 @@ Customer Dashboard/Create Booking/Customize Booking
 
 Payment 
 
-<p align="center"> <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/46474296/813e0f08-bf37-4769-a20b-8d61ba7410c4"> 
+<p align="center"> <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/46474296/d12c1fc3-8105-4e6b-b161-3181ecc967be"
+> 
 
 </p> <p align="center"> <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/46474296/b2368955-4c4f-4cd6-a436-04077c054ba4
 "> </p>
