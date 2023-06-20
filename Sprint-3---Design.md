@@ -14,6 +14,14 @@
   <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/29fe4fc3-d841-4c57-a665-5a42224ace54">
 </p>
 
+
+## Wireframes for main use cases 
+Login/Register
+
+<p align="center"> <img src="![Wireframes drawio (3)](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/46474296/393676da-6c21-4959-8bd9-4ff872d9eb8e)"> </p>
+
+
+
 ## Software Architecture 
 
 ### Functional View
