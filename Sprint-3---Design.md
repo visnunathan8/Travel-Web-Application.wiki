@@ -172,3 +172,9 @@ The deployment view considers the distribution and hosting of different componen
   <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/d95b45de-ed36-4bbb-9817-7fa111194649">
 </p>
 
+## Activity Diagram
+
+<p align="center">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/59483225/ec4bc6cf-c29c-4052-8e0d-6c8f39a7cd3a">
+
+</p>
