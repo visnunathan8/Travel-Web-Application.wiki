@@ -20,7 +20,7 @@ Login/Register
 
 <p align="center"> <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/46474296/393676da-6c21-4959-8bd9-4ff872d9eb8e"> </p>
 
-
+<p align="center"> <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/46474296/7fedf17d-4a81-4cd7-8651-5e30fbd8fa06"> </p>
 
 ## Software Architecture 
 
