@@ -28,6 +28,12 @@ Travel Agent Dashboard/Create a new travel package
 
 <p align="center"> <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/46474296/8a49d3cb-0e56-408b-9af8-7be81550c66a"> </p>
 
+Customer Dashboard/Create Booking/Customize Booking
+<p align="center"> <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/46474296/00756665-a242-43a7-adf1-6b5faf06f058"> 
+
+</p> <p align="center"> <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/46474296/572ed203-7349-435b-9e97-d793e6b76332"> </p>
+
+
 
 ## Software Architecture 
 
