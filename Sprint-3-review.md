@@ -262,8 +262,7 @@ During the review meeting, the status of the tasks based on selected user storie
 ## Demo of Completed Work
 
 At the end of Sprint 3, the demo of the completed work has been presented using video evidence accessible through the link provided below.
-* [LINK OF THE DEMO VIDEO 1 FOR SPRINT 3](https://drive.google.com/file/d/1SafuTr98md0gIygpfIno5EkoA1PGxofi/view?usp=drive_link)
-* [LINK OF THE DEMO VIDEO 2 FOR SPRINT 3](https://drive.google.com/file/d/1dO51FMV_jXEpxOgH1dPb-6dJvFV2RGyT/view?usp=drive_link)
+* [LINK OF THE DEMO VIDEO FOR SPRINT 3](https://drive.google.com/file/d/1AW7DHcZ35Kob8h5h2MtHSlf40SPwmrgf/view?usp=drive_link)
 
 Further, the demo of the completed work can be represented using user experience as presented below.
 * **Travel Agent _(EPIC 3)_**: A travel agent is able to login to the web application by entering his username and password. He is able to add, modify and delete agents. He is able to create a report based on customer bookings and bookings by destination.
