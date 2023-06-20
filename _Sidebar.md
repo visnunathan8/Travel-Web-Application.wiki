@@ -53,3 +53,5 @@
 * [SPRINT REVIEW](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/Sprint-3-review)
 
 * [SPRINT RETROSPECTIVE](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/SPRINT-3---Retrospective)
+
+* [TESTING REPORT](https://github.com/visnunathan8/COEN6311AA_INNOVATORS/wiki/SPRINT-3---Testing-Report)
