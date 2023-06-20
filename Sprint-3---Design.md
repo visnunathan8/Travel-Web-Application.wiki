@@ -22,6 +22,13 @@ Login/Register
 
 <p align="center"> <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/46474296/7fedf17d-4a81-4cd7-8651-5e30fbd8fa06"> </p>
 
+Travel Agent Dashboard/Create a new travel package 
+
+<p align="center"> <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/46474296/d8f8db6e-8c52-4c45-ac59-d1ccebfda125"> </p> 
+
+<p align="center"> <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/46474296/8a49d3cb-0e56-408b-9af8-7be81550c66a"> </p>
+
+
 ## Software Architecture 
 
 ### Functional View
