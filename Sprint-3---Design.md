@@ -11,9 +11,8 @@
 ## Use case diagram
 
 <p align="center">
-  <img src="">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/29fe4fc3-d841-4c57-a665-5a42224ace54">
 </p>
-
 
 ## Software Architecture 
 
@@ -71,24 +70,24 @@ The deployment view considers the distribution and hosting of different componen
 ### Admin sequence diagram
 
 <p align="center">
-  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/b0cfc723-64c5-47d3-b5e5-cb0c16c1822b">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/584af85e-02fc-4d6f-a762-a3be77568541">
 </p>
 
 ### Travel agent sequence diagram
 
 <p align="center">
-  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/90ba2654-0351-4c33-8450-dd182eec4efc">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/8eee943b-379f-4571-8fca-dad01ce62ddf">
 </p>
 
 ### Customer Sequence Diagram 
 
 <p align="center">
-  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/33e10f52-6157-4f1a-8c5d-232450a7c313">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/205c95e7-a67f-4cbe-b3a3-f8e769441220">
 </p>
 
 ## Class Diagram
 
 <p align="center">
-  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/524d6498-4d7f-419e-bf8a-03ef64f817f3">
+  <img src="https://github.com/visnunathan8/COEN6311AA_INNOVATORS/assets/133191668/d95b45de-ed36-4bbb-9817-7fa111194649">
 </p>
 
