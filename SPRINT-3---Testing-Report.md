@@ -18,7 +18,7 @@ necessary. These test cases are meant to cover all possible user actions to ensu
 
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-dad8547a-7fff-66e0-e4aa-a13eb9ca962b"><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">UC01: </span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:#ffffff;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Make payments</span></p><div dir="ltr" style="margin-left:-32.25pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-dc20a98f-7fff-c2be-37f8-9e5657dcfb03"><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br /></span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">UC01: </span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:#ffffff;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Make payments</span></p><div dir="ltr" style="margin-left:-32.25pt;" align="left">
 
 Belongs To | UC01 | Use Case Names | Make Payments
 -- | -- | -- | --
@@ -48,7 +48,7 @@ Pay button in the payment interface clicked. Unsuccessful case. | Able to see Re
 
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3f57092e-7fff-e036-9a1b-cd85671ad8b9"><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">UC02: </span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:#ffffff;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Notifications</span></p><div dir="ltr" style="margin-left:-32.25pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-dc20a98f-7fff-c2be-37f8-9e5657dcfb03"><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br /></span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">UC02: </span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:#ffffff;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Notifications</span></p><div dir="ltr" style="margin-left:-32.25pt;" align="left">
 
 Belongs To | UC02 | Use Case Names | Send Notifications, Booking
 -- | -- | -- | --
@@ -77,7 +77,7 @@ Click on the notification status bar to view new notifications. | Able to view n
 
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a8cf83fb-7fff-fd0f-ac95-a47dd9fa505e"><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">UC03: </span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:#ffffff;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Generate reports</span></p><div dir="ltr" style="margin-left:-32.25pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-dc20a98f-7fff-c2be-37f8-9e5657dcfb03"><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br /></span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">UC03: </span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:#ffffff;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Generate reports</span></p><div dir="ltr" style="margin-left:-32.25pt;" align="left">
 
 Belongs To | UC03 | Use Case Names | View report, Booking,Access account(Admin)
 -- | -- | -- | --
@@ -123,7 +123,7 @@ Description |   | The admin enters/clicks the create agent to create new agent,
 </html>
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-6472a2af-7fff-3c5a-92bc-d2d6bc20f967"><div dir="ltr" style="margin-left:-32.25pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-83159b21-7fff-9480-a859-96ca57444c77"><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;"></p><div dir="ltr" style="margin-left:-32.25pt;" align="left">
 
 Inputs | Expected Output | Results
 -- | -- | --
@@ -138,7 +138,7 @@ Verify if the travel agent is successfully created and added to the system. | Ab
 </html>
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-fa0e7369-7fff-5b1a-e502-2f142cf9c40e"><br /><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">UC05: </span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:#ffffff;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Custom package</span></p><div dir="ltr" style="margin-left:-32.25pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-dc20a98f-7fff-c2be-37f8-9e5657dcfb03"><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br /></span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">UC05: </span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:#ffffff;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Custom package</span></p><div dir="ltr" style="margin-left:-32.25pt;" align="left">
 
 Belongs To | UC05 | Use Case Names | Travel agent
 -- | -- | -- | --
@@ -152,7 +152,7 @@ Description |   | The customer enters/clicks the create custom package to creat
 </html>
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-9bfaa70f-7fff-82e0-5f01-a669f9270ee6"><div dir="ltr" style="margin-left:-32.25pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-83159b21-7fff-9480-a859-96ca57444c77"><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;"></p><div dir="ltr" style="margin-left:-32.25pt;" align="left">
 
 Inputs | Expected Output | Results
 -- | -- | --
@@ -168,7 +168,7 @@ The calculated total cost matched the expected total cost based on the individua
 </html>
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b0b2c635-7fff-ab55-a499-ebb900b2864a"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">UC06: </span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:#ffffff;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Redirect to Login</span></p><div dir="ltr" style="margin-left:-32.25pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-dc20a98f-7fff-c2be-37f8-9e5657dcfb03"><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br /></span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">UC06: </span><span style="font-size:12pt;font-family:Arial;color:#0e1116;background-color:#ffffff;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Redirect to Login</span></p><div dir="ltr" style="margin-left:-32.25pt;" align="left">
 
 Belongs To | UC06 | Use Case Names | Access account
 -- | -- | -- | --
@@ -182,7 +182,7 @@ Description |   | The customer enters information in the Registration form to c
 </html>
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-8ac4b38a-7fff-d26e-f6e9-771e2083e748"><div dir="ltr" style="margin-left:-32.25pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-83159b21-7fff-9480-a859-96ca57444c77"><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;"></p><div dir="ltr" style="margin-left:-32.25pt;" align="left">
 
 Inputs | Expected Output | Results
 -- | -- | --
