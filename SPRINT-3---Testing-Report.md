@@ -141,7 +141,7 @@ Description |   | The customer enters information in the Registration form to c
 Inputs | Values | Expected Output | Results
 Access the customer interface of the travel website. |   | The customer interface was accessible without any issues. | PASS
 Navigate to the registration page. |   | The registration page was visible and functional. | PASS
-Fill in the required registration information, such as name, Username,date of birth and password. |   | The system allows the customer to select the desired components for the package. | PASS
+Fill in the required registration information, such as name, Username,date of birth and password. |   | Able to Fill in the required registration information, such as name, Username,date of birth and password. | PASS
 Submit the registration form. |   | The registration form allowed the customer to enter the required information. | PASS
 Observe the resulting page or the redirection after form submission. |   | After submitting the registration form, the system processed the registration and displayed a resulting page or redirected the customer. | PASS
 Verify that the customer is redirected to the login page. |   | The customer was successfully redirected to the login page. | PASS
