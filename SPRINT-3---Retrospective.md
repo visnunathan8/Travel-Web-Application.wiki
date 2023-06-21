@@ -49,11 +49,11 @@ Sprint Three focused on building upon the foundations established in Sprint One,
 
 **1. Learning Curve and Skill Transition:**
  
-Upgrading from Angular 2 to Angular 7 involved learning new concepts, features, and best practices. Developers needed time to familiarize themselves with the changes and acquire the necessary skills to work effectively with the updated framework. This can leaded to a temporary slowdown in development as the team adjusted to the new technology.
+Upgrading from Angular 2 to Angular 16 involved learning new concepts, features, and best practices. Developers needed time to familiarize themselves with the changes and acquire the necessary skills to work effectively with the updated framework. This can leaded to a temporary slowdown in development as the team adjusted to the new technology.
 
 **2. Compatibility and Migration:**
 
-Migrating an existing codebase from Angular 2 to Angular 7 was a complex task. Compatibility issues arised due to differences in syntax, module structure between the two versions. The last sprint required dedicated effort to ensure a smooth migration, including identifying and resolving compatibility issues.
+Migrating an existing codebase from Angular 2 to Angular 16 was a complex task. Compatibility issues arised due to differences in syntax, module structure between the two versions. The last sprint required dedicated effort to ensure a smooth migration, including identifying and resolving compatibility issues.
 
 **3. User Feedback and Iterative Design:**
 
